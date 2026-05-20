@@ -1,0 +1,29 @@
+# Package Status: Co-Evolution Of Public Transport Access And Ridership
+
+Generated: 2026-05-20 13:10:44 AEST
+
+## Audit State
+
+- Row ID: `paper-2024-11`
+- Pipeline: `READY-TO-UPLOAD/PUBLIC`
+- Upload action: `derived_only_candidate`
+- Packaging status: `ready_to_package_review`
+- Rights status: `likely_clear_with_provenance`
+- Controlled access status: `none`
+- Human subjects status: `no`
+- Bibliographic citation: Rayaprolu, Levinson. (2024). Co-Evolution Of Public Transport Access And Ridership. JTG 116:103844 (Apr 2024). 10.1016/j.jtrangeo.2024.103844
+
+## Package Checks
+
+- Files in manifest: 89
+- Paper reference files: 2
+- Code candidates: 75
+- Data candidates: 0
+- Archive candidates: 0
+- Review-only files: 0
+
+## Upload Boundary
+
+- Use `PACKAGE_MANIFEST.csv` as the upload checklist.
+- Treat files under `paper/` as local reference copies unless rights review explicitly clears them.
+- Confirm finality and license before repository creation.

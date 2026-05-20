@@ -1,0 +1,2476 @@
+stop_id,stop_name,journeys,cy
+200020,Circular Quay Station,1708839.0,1976
+200030,Martin Place Station,,1976
+200040,Museum Station,750522.5,1976
+200050,St James Station,998314.5,1976
+200060,Central Station,5810384.5,1976
+200070,Town Hall Station,3331042.0,1976
+200080,Wynyard Station,4964808.5,1976
+201110,Kings Cross Station,,1976
+201510,Redfern Station,1762833.5,1976
+201520,Macdonaldtown Station,133226.5,1976
+202210,Bondi Junction Station,,1976
+202710,Edgecliff Station,,1976
+204210,Newtown Station,953199.5,1976
+204310,Erskineville Station,547816.5,1976
+204410,St Peters Station,751057.5,1976
+204420,Sydenham Station,1168720.5,1976
+204430,Tempe Station,573725.5,1976
+204810,Stanmore Station,889498.5,1976
+204910,Petersham Station,758488.0,1976
+204920,Lewisham Station,510038.0,1976
+206010,North Sydney Station,1698163.5,1976
+206020,Waverton Station,584628.0,1976
+206110,Milsons Point Station,1748855.0,1976
+206410,Artarmon Station,1032315.0,1976
+206510,Wollstonecraft Station,648806.5,1976
+206520,St Leonards Station,1247343.0,1976
+206710,Chatswood Station,2337174.0,1976
+206910,Roseville Station,675740.5,1976
+207010,Lindfield Station,899508.0,1976
+207110,Killara Station,492649.5,1976
+207210,Gordon Station,1106930.5,1976
+207310,Pymble Station,671456.0,1976
+207410,Turramurra Station,916694.5,1976
+207420,Warrawee Station,253806.0,1976
+207610,Wahroonga Station,572412.0,1976
+207620,Normanhurst Station,225639.5,1976
+207710,Waitara Station,513657.0,1976
+207720,Hornsby Station,1485132.0,1976
+207730,Asquith Station,191489.5,1976
+207910,Mount Colah Station,135406.5,1976
+208010,Mount Kuring-Gai Station,83081.0,1976
+208110,Berowra Station,187478.0,1976
+211410,Denistone Station,157066.0,1976
+211420,West Ryde Station,1161779.0,1976
+211430,Meadowbank Station,577365.5,1976
+211610,Rydalmere Station,58060.0,1976
+211710,Telopea Station,162025.5,1976
+211720,Dundas Station,100491.5,1976
+211810,Carlingford Station,126527.0,1976
+211910,Beecroft Station,507490.5,1976
+211920,Cheltenham Station,172206.5,1976
+212010,Thornleigh Station,311472.5,1976
+212020,Pennant Hills Station,582580.0,1976
+212110,Epping Station,1458987.5,1976
+212210,Eastwood Station,1312054.0,1976
+213010,Summer Hill Station,1137913.5,1976
+213110,Ashfield Station,2044764.0,1976
+213210,Croydon Station,697007.0,1976
+213410,Burwood Station,2674899.5,1976
+213510,Strathfield Station,3197805.5,1976
+213710,North Strathfield Station,274298.0,1976
+213810,Concord West Station,307243.5,1976
+213820,Rhodes Station,146891.0,1976
+214010,Homebush Station,729299.0,1976
+214020,Flemington Station,529596.0,1976
+214110,Lidcombe Station,1650620.5,1976
+214120,Berala Station,634488.5,1976
+214210,Camellia Station,26978.0,1976
+214230,Clyde Station,195738.5,1976
+214240,Granville Station,1722198.5,1976
+214310,Regents Park Station,488188.0,1976
+214320,Birrong Station,302191.5,1976
+214410,Auburn Station,1715625.0,1976
+214510,Westmead Station,474101.5,1976
+214520,Wentworthville Station,825288.5,1976
+214530,Pendle Hill Station,635107.5,1976
+214610,Toongabbie Station,647337.0,1976
+214710,Seven Hills Station,1282973.0,1976
+214810,Blacktown Station,2606763.0,1976
+214820,Marayong Station,218458.5,1976
+215010,Harris Park Station,331421.5,1976
+215020,Parramatta Station,2387109.5,1976
+216010,Merrylands Station,1419396.5,1976
+216110,Guildford Station,844445.0,1976
+216120,Yennora Station,246754.5,1976
+216210,Sefton Station,310183.0,1976
+216220,Chester Hill Station,660493.0,1976
+216310,Leightonfield Station,113464.0,1976
+216320,Villawood Station,305439.0,1976
+216330,Carramar Station,310660.5,1976
+216510,Fairfield Station,1841451.0,1976
+216610,Canley Vale Station,692036.5,1976
+216620,Cabramatta Station,2080262.5,1976
+216710,Glenfield Station,124726.5,1976
+217010,Warwick Farm Station,373146.0,1976
+217020,Liverpool Station,2369174.5,1976
+217030,Casula Station,,1976
+217310,Holsworthy Station,,1976
+219210,Belmore Station,1068696.5,1976
+219310,Hurlstone Park Station,521747.0,1976
+219320,Canterbury Station,736904.0,1976
+219410,Campsie Station,1766573.5,1976
+219510,Lakemba Station,1463503.0,1976
+219520,Wiley Park Station,809525.0,1976
+219610,Punchbowl Station,1293228.0,1976
+219910,Yagoona Station,801221.5,1976
+220010,Bankstown Station,2125517.5,1976
+220310,Dulwich Hill Station,716281.0,1976
+220410,Marrickville Station,851164.5,1976
+220520,Arncliffe Station,754961.5,1976
+220530,Turrella Station,188627.0,1976
+220710,Bardwell Park Station,336763.5,1976
+220720,Bexley North Station,438863.0,1976
+220810,Kingsgrove Station,741092.5,1976
+220910,Beverly Hills Station,614468.0,1976
+220920,Narwee Station,572989.0,1976
+221010,Riverwood Station,944163.5,1976
+221110,Padstow Station,851228.0,1976
+221210,Revesby Station,924764.0,1976
+221310,Panania Station,753501.5,1976
+221320,East Hills Station,264351.5,1976
+221610,Banksia Station,440393.5,1976
+221620,Rockdale Station,2088868.5,1976
+221710,Kogarah Station,1855337.5,1976
+221810,Carlton Station,591226.5,1976
+222010,Hurstville Station,2562575.5,1976
+222020,Allawah Station,465076.5,1976
+222210,Penshurst Station,763375.5,1976
+222310,Mortdale Station,1107104.5,1976
+222320,Oatley Station,568910.5,1976
+222610,Como Station,412460.5,1976
+222620,Jannali Station,905814.5,1976
+222710,Gymea Station,730796.0,1976
+222810,Miranda Station,687693.5,1976
+222910,Caringbah Station,933179.0,1976
+223010,Woolooware Station,341682.0,1976
+223020,Cronulla Station,850426.5,1976
+223210,Sutherland Station,1108719.0,1976
+223220,Loftus Station,102881.0,1976
+223230,Kirrawee Station,356267.5,1976
+223310,Engadine Station,362564.0,1976
+223320,Heathcote Station,143547.0,1976
+256010,Leumeah Station,217288.5,1976
+256020,Campbelltown Station,761496.5,1976
+256030,Macarthur Station,,1976
+256410,Macquarie Fields Station,241572.0,1976
+256510,Ingleburn Station,281119.0,1976
+256610,Minto Station,73041.5,1976
+274710,Werrington Station,161143.0,1976
+274720,Kingswood Station,412182.0,1976
+275010,Penrith Station,917464.5,1976
+275020,Emu Plains Station,278136.5,1976
+275310,East Richmond Station,29773.5,1976
+275320,Richmond Station,114228.5,1976
+275610,Mulgrave Station,15334.5,1976
+275620,Windsor Station,146725.0,1976
+275630,Clarendon Station,5083.0,1976
+276010,St Marys Station,1176417.0,1976
+276220,Schofields Station,110541.0,1976
+276310,Quakers Hill Station,156650.0,1976
+276510,Riverstone Station,287487.5,1976
+276520,Vineyard Station,,1976
+276610,Rooty Hill Station,341305.5,1976
+276710,Doonside Station,341093.5,1976
+277010,Mount Druitt Station,1208494.0,1976
+200020,Circular Quay Station,1818802.5,1977
+200030,Martin Place Station,,1977
+200040,Museum Station,752784.0,1977
+200050,St James Station,963605.0,1977
+200060,Central Station,6084098.5,1977
+200070,Town Hall Station,3525890.5,1977
+200080,Wynyard Station,5074094.5,1977
+201110,Kings Cross Station,,1977
+201510,Redfern Station,1766985.5,1977
+201520,Macdonaldtown Station,123789.0,1977
+202210,Bondi Junction Station,,1977
+202710,Edgecliff Station,,1977
+204210,Newtown Station,929305.0,1977
+204310,Erskineville Station,567724.5,1977
+204410,St Peters Station,728760.5,1977
+204420,Sydenham Station,1141708.5,1977
+204430,Tempe Station,574550.5,1977
+204810,Stanmore Station,880009.5,1977
+204910,Petersham Station,732205.5,1977
+204920,Lewisham Station,394749.0,1977
+206010,North Sydney Station,1730707.0,1977
+206020,Waverton Station,591916.0,1977
+206110,Milsons Point Station,1673581.5,1977
+206410,Artarmon Station,1059469.5,1977
+206510,Wollstonecraft Station,656040.5,1977
+206520,St Leonards Station,1348233.0,1977
+206710,Chatswood Station,2413084.5,1977
+206910,Roseville Station,682341.0,1977
+207010,Lindfield Station,910537.0,1977
+207110,Killara Station,486895.5,1977
+207210,Gordon Station,1128005.5,1977
+207310,Pymble Station,697620.0,1977
+207410,Turramurra Station,933652.0,1977
+207420,Warrawee Station,253548.0,1977
+207610,Wahroonga Station,574359.0,1977
+207620,Normanhurst Station,239095.5,1977
+207710,Waitara Station,524562.0,1977
+207720,Hornsby Station,1505613.5,1977
+207730,Asquith Station,187119.5,1977
+207910,Mount Colah Station,130584.5,1977
+208010,Mount Kuring-Gai Station,82902.0,1977
+208110,Berowra Station,186752.0,1977
+211410,Denistone Station,159344.0,1977
+211420,West Ryde Station,1128249.0,1977
+211430,Meadowbank Station,562079.5,1977
+211610,Rydalmere Station,55584.5,1977
+211710,Telopea Station,176876.5,1977
+211720,Dundas Station,105382.0,1977
+211810,Carlingford Station,123455.5,1977
+211910,Beecroft Station,543616.0,1977
+211920,Cheltenham Station,167173.5,1977
+212010,Thornleigh Station,333779.5,1977
+212020,Pennant Hills Station,578260.5,1977
+212110,Epping Station,1408191.5,1977
+212210,Eastwood Station,1331019.0,1977
+213010,Summer Hill Station,1133163.5,1977
+213110,Ashfield Station,2010109.0,1977
+213210,Croydon Station,697331.5,1977
+213410,Burwood Station,2574384.5,1977
+213510,Strathfield Station,3180759.5,1977
+213710,North Strathfield Station,286137.5,1977
+213810,Concord West Station,300509.0,1977
+213820,Rhodes Station,141396.5,1977
+214010,Homebush Station,703985.5,1977
+214020,Flemington Station,551464.0,1977
+214110,Lidcombe Station,1645002.5,1977
+214120,Berala Station,629043.5,1977
+214210,Camellia Station,25428.0,1977
+214230,Clyde Station,204819.5,1977
+214240,Granville Station,1674303.5,1977
+214310,Regents Park Station,478071.5,1977
+214320,Birrong Station,303106.0,1977
+214410,Auburn Station,1617311.0,1977
+214510,Westmead Station,469958.5,1977
+214520,Wentworthville Station,843336.0,1977
+214530,Pendle Hill Station,635926.0,1977
+214610,Toongabbie Station,647117.0,1977
+214710,Seven Hills Station,1339829.0,1977
+214810,Blacktown Station,2689397.5,1977
+214820,Marayong Station,247207.0,1977
+215010,Harris Park Station,337856.0,1977
+215020,Parramatta Station,2450940.5,1977
+216010,Merrylands Station,1426327.0,1977
+216110,Guildford Station,822791.0,1977
+216120,Yennora Station,240978.5,1977
+216210,Sefton Station,296897.5,1977
+216220,Chester Hill Station,633941.0,1977
+216310,Leightonfield Station,121529.5,1977
+216320,Villawood Station,294949.0,1977
+216330,Carramar Station,286195.5,1977
+216510,Fairfield Station,1813072.0,1977
+216610,Canley Vale Station,680347.0,1977
+216620,Cabramatta Station,2176369.5,1977
+216710,Glenfield Station,151784.5,1977
+217010,Warwick Farm Station,395780.5,1977
+217020,Liverpool Station,2433186.5,1977
+217030,Casula Station,,1977
+217310,Holsworthy Station,,1977
+219210,Belmore Station,1063959.0,1977
+219310,Hurlstone Park Station,503166.0,1977
+219320,Canterbury Station,737099.0,1977
+219410,Campsie Station,1793516.0,1977
+219510,Lakemba Station,1455383.5,1977
+219520,Wiley Park Station,821408.0,1977
+219610,Punchbowl Station,1311782.0,1977
+219910,Yagoona Station,814639.0,1977
+220010,Bankstown Station,2116005.5,1977
+220310,Dulwich Hill Station,706855.0,1977
+220410,Marrickville Station,843183.5,1977
+220520,Arncliffe Station,749315.5,1977
+220530,Turrella Station,183771.5,1977
+220710,Bardwell Park Station,338715.5,1977
+220720,Bexley North Station,436772.5,1977
+220810,Kingsgrove Station,713765.5,1977
+220910,Beverly Hills Station,618185.5,1977
+220920,Narwee Station,572999.5,1977
+221010,Riverwood Station,931234.0,1977
+221110,Padstow Station,808709.5,1977
+221210,Revesby Station,894567.0,1977
+221310,Panania Station,751254.0,1977
+221320,East Hills Station,268160.5,1977
+221610,Banksia Station,447061.5,1977
+221620,Rockdale Station,2117459.5,1977
+221710,Kogarah Station,1918105.0,1977
+221810,Carlton Station,619212.0,1977
+222010,Hurstville Station,2586466.0,1977
+222020,Allawah Station,511936.0,1977
+222210,Penshurst Station,786714.5,1977
+222310,Mortdale Station,1117060.0,1977
+222320,Oatley Station,556781.5,1977
+222610,Como Station,419799.0,1977
+222620,Jannali Station,935370.0,1977
+222710,Gymea Station,747689.0,1977
+222810,Miranda Station,689404.0,1977
+222910,Caringbah Station,922373.0,1977
+223010,Woolooware Station,339842.0,1977
+223020,Cronulla Station,850397.5,1977
+223210,Sutherland Station,1124878.0,1977
+223220,Loftus Station,103792.0,1977
+223230,Kirrawee Station,361617.0,1977
+223310,Engadine Station,381593.5,1977
+223320,Heathcote Station,135867.0,1977
+256010,Leumeah Station,246911.0,1977
+256020,Campbelltown Station,847570.5,1977
+256030,Macarthur Station,,1977
+256410,Macquarie Fields Station,258854.5,1977
+256510,Ingleburn Station,313823.0,1977
+256610,Minto Station,89193.0,1977
+274710,Werrington Station,192628.5,1977
+274720,Kingswood Station,412941.0,1977
+275010,Penrith Station,1035041.0,1977
+275020,Emu Plains Station,309209.5,1977
+275310,East Richmond Station,26772.5,1977
+275320,Richmond Station,121145.5,1977
+275610,Mulgrave Station,14217.0,1977
+275620,Windsor Station,154285.0,1977
+275630,Clarendon Station,4198.5,1977
+276010,St Marys Station,1224817.5,1977
+276220,Schofields Station,116298.5,1977
+276310,Quakers Hill Station,173987.5,1977
+276510,Riverstone Station,300611.5,1977
+276520,Vineyard Station,,1977
+276610,Rooty Hill Station,336028.0,1977
+276710,Doonside Station,359219.0,1977
+277010,Mount Druitt Station,1307793.0,1977
+200020,Circular Quay Station,1833303.5,1978
+200030,Martin Place Station,,1978
+200040,Museum Station,780422.0,1978
+200050,St James Station,970056.0,1978
+200060,Central Station,6267326.5,1978
+200070,Town Hall Station,3729172.0,1978
+200080,Wynyard Station,5222292.5,1978
+201110,Kings Cross Station,,1978
+201510,Redfern Station,1756584.0,1978
+201520,Macdonaldtown Station,117524.0,1978
+202210,Bondi Junction Station,,1978
+202710,Edgecliff Station,,1978
+204210,Newtown Station,893577.0,1978
+204310,Erskineville Station,606478.0,1978
+204410,St Peters Station,713204.0,1978
+204420,Sydenham Station,1082433.0,1978
+204430,Tempe Station,593595.0,1978
+204810,Stanmore Station,856874.5,1978
+204910,Petersham Station,720165.5,1978
+204920,Lewisham Station,379264.0,1978
+206010,North Sydney Station,1808232.0,1978
+206020,Waverton Station,595579.0,1978
+206110,Milsons Point Station,1613166.0,1978
+206410,Artarmon Station,1055432.5,1978
+206510,Wollstonecraft Station,653933.5,1978
+206520,St Leonards Station,1429336.5,1978
+206710,Chatswood Station,2484944.5,1978
+206910,Roseville Station,666418.5,1978
+207010,Lindfield Station,902681.5,1978
+207110,Killara Station,499848.0,1978
+207210,Gordon Station,1150660.0,1978
+207310,Pymble Station,709680.0,1978
+207410,Turramurra Station,939879.5,1978
+207420,Warrawee Station,256151.0,1978
+207610,Wahroonga Station,574871.5,1978
+207620,Normanhurst Station,247105.0,1978
+207710,Waitara Station,528763.5,1978
+207720,Hornsby Station,1525814.0,1978
+207730,Asquith Station,194200.5,1978
+207910,Mount Colah Station,131814.5,1978
+208010,Mount Kuring-Gai Station,79609.5,1978
+208110,Berowra Station,192356.0,1978
+211410,Denistone Station,153952.5,1978
+211420,West Ryde Station,1068593.0,1978
+211430,Meadowbank Station,553249.5,1978
+211610,Rydalmere Station,51317.0,1978
+211710,Telopea Station,193149.0,1978
+211720,Dundas Station,108046.5,1978
+211810,Carlingford Station,131411.5,1978
+211910,Beecroft Station,573260.5,1978
+211920,Cheltenham Station,170977.0,1978
+212010,Thornleigh Station,327571.5,1978
+212020,Pennant Hills Station,576960.5,1978
+212110,Epping Station,1395800.5,1978
+212210,Eastwood Station,1345658.5,1978
+213010,Summer Hill Station,1104450.0,1978
+213110,Ashfield Station,1939427.0,1978
+213210,Croydon Station,667895.0,1978
+213410,Burwood Station,2707904.0,1978
+213510,Strathfield Station,3148097.0,1978
+213710,North Strathfield Station,268212.5,1978
+213810,Concord West Station,291509.0,1978
+213820,Rhodes Station,132787.0,1978
+214010,Homebush Station,677160.5,1978
+214020,Flemington Station,568822.5,1978
+214110,Lidcombe Station,1648025.0,1978
+214120,Berala Station,617955.5,1978
+214210,Camellia Station,23163.0,1978
+214230,Clyde Station,208078.5,1978
+214240,Granville Station,1633692.0,1978
+214310,Regents Park Station,475779.5,1978
+214320,Birrong Station,298952.5,1978
+214410,Auburn Station,1580017.0,1978
+214510,Westmead Station,463955.0,1978
+214520,Wentworthville Station,856505.5,1978
+214530,Pendle Hill Station,627557.5,1978
+214610,Toongabbie Station,645358.0,1978
+214710,Seven Hills Station,1398692.0,1978
+214810,Blacktown Station,2724008.0,1978
+214820,Marayong Station,269678.0,1978
+215010,Harris Park Station,331997.5,1978
+215020,Parramatta Station,2457205.0,1978
+216010,Merrylands Station,1430562.5,1978
+216110,Guildford Station,842231.5,1978
+216120,Yennora Station,236616.0,1978
+216210,Sefton Station,278101.0,1978
+216220,Chester Hill Station,618621.5,1978
+216310,Leightonfield Station,158204.5,1978
+216320,Villawood Station,277567.5,1978
+216330,Carramar Station,286696.0,1978
+216510,Fairfield Station,1806005.0,1978
+216610,Canley Vale Station,667528.5,1978
+216620,Cabramatta Station,2200440.5,1978
+216710,Glenfield Station,178795.5,1978
+217010,Warwick Farm Station,393720.0,1978
+217020,Liverpool Station,2452968.5,1978
+217030,Casula Station,,1978
+217310,Holsworthy Station,,1978
+219210,Belmore Station,1043502.0,1978
+219310,Hurlstone Park Station,478175.5,1978
+219320,Canterbury Station,717468.0,1978
+219410,Campsie Station,1788667.0,1978
+219510,Lakemba Station,1426111.5,1978
+219520,Wiley Park Station,806236.5,1978
+219610,Punchbowl Station,1296468.5,1978
+219910,Yagoona Station,777763.5,1978
+220010,Bankstown Station,2048728.5,1978
+220310,Dulwich Hill Station,681593.0,1978
+220410,Marrickville Station,824410.5,1978
+220520,Arncliffe Station,732916.0,1978
+220530,Turrella Station,173702.0,1978
+220710,Bardwell Park Station,328563.0,1978
+220720,Bexley North Station,425511.5,1978
+220810,Kingsgrove Station,684038.5,1978
+220910,Beverly Hills Station,588867.0,1978
+220920,Narwee Station,573139.5,1978
+221010,Riverwood Station,912690.0,1978
+221110,Padstow Station,804860.0,1978
+221210,Revesby Station,886144.5,1978
+221310,Panania Station,724279.5,1978
+221320,East Hills Station,304962.0,1978
+221610,Banksia Station,443033.0,1978
+221620,Rockdale Station,2134615.0,1978
+221710,Kogarah Station,1944289.0,1978
+221810,Carlton Station,601578.5,1978
+222010,Hurstville Station,2567227.5,1978
+222020,Allawah Station,509718.5,1978
+222210,Penshurst Station,781635.0,1978
+222310,Mortdale Station,1101549.5,1978
+222320,Oatley Station,550838.5,1978
+222610,Como Station,412390.0,1978
+222620,Jannali Station,965315.5,1978
+222710,Gymea Station,769519.0,1978
+222810,Miranda Station,683669.0,1978
+222910,Caringbah Station,929616.0,1978
+223010,Woolooware Station,322301.5,1978
+223020,Cronulla Station,801321.5,1978
+223210,Sutherland Station,1142587.0,1978
+223220,Loftus Station,107681.0,1978
+223230,Kirrawee Station,367706.5,1978
+223310,Engadine Station,396589.5,1978
+223320,Heathcote Station,154161.5,1978
+256010,Leumeah Station,299826.5,1978
+256020,Campbelltown Station,908573.5,1978
+256030,Macarthur Station,,1978
+256410,Macquarie Fields Station,283150.5,1978
+256510,Ingleburn Station,344854.0,1978
+256610,Minto Station,137529.5,1978
+274710,Werrington Station,208018.5,1978
+274720,Kingswood Station,427496.5,1978
+275010,Penrith Station,1135045.0,1978
+275020,Emu Plains Station,323844.5,1978
+275310,East Richmond Station,26693.0,1978
+275320,Richmond Station,135606.5,1978
+275610,Mulgrave Station,13207.5,1978
+275620,Windsor Station,159266.5,1978
+275630,Clarendon Station,4100.5,1978
+276010,St Marys Station,1272485.5,1978
+276220,Schofields Station,118714.5,1978
+276310,Quakers Hill Station,168961.0,1978
+276510,Riverstone Station,296119.5,1978
+276520,Vineyard Station,,1978
+276610,Rooty Hill Station,338880.5,1978
+276710,Doonside Station,358881.0,1978
+277010,Mount Druitt Station,1378337.0,1978
+200020,Circular Quay Station,1850492.5,1979
+200030,Martin Place Station,,1979
+200040,Museum Station,780000.0,1979
+200050,St James Station,918706.5,1979
+200060,Central Station,6892910.5,1979
+200070,Town Hall Station,4797782.0,1979
+200080,Wynyard Station,5328203.5,1979
+201110,Kings Cross Station,,1979
+201510,Redfern Station,1836387.0,1979
+201520,Macdonaldtown Station,129091.0,1979
+202210,Bondi Junction Station,,1979
+202710,Edgecliff Station,,1979
+204210,Newtown Station,905500.0,1979
+204310,Erskineville Station,629006.5,1979
+204410,St Peters Station,712454.0,1979
+204420,Sydenham Station,1058557.0,1979
+204430,Tempe Station,570546.0,1979
+204810,Stanmore Station,843084.0,1979
+204910,Petersham Station,714231.0,1979
+204920,Lewisham Station,472867.5,1979
+206010,North Sydney Station,1947625.0,1979
+206020,Waverton Station,591965.5,1979
+206110,Milsons Point Station,1587962.0,1979
+206410,Artarmon Station,1092522.5,1979
+206510,Wollstonecraft Station,664965.5,1979
+206520,St Leonards Station,1515226.5,1979
+206710,Chatswood Station,2690867.0,1979
+206910,Roseville Station,691017.5,1979
+207010,Lindfield Station,927197.0,1979
+207110,Killara Station,537142.0,1979
+207210,Gordon Station,1209489.5,1979
+207310,Pymble Station,759429.0,1979
+207410,Turramurra Station,977052.5,1979
+207420,Warrawee Station,268702.5,1979
+207610,Wahroonga Station,613225.0,1979
+207620,Normanhurst Station,244574.5,1979
+207710,Waitara Station,552559.5,1979
+207720,Hornsby Station,1627642.0,1979
+207730,Asquith Station,210852.0,1979
+207910,Mount Colah Station,139977.0,1979
+208010,Mount Kuring-Gai Station,83559.5,1979
+208110,Berowra Station,210092.5,1979
+211410,Denistone Station,155768.0,1979
+211420,West Ryde Station,1093892.5,1979
+211430,Meadowbank Station,581045.0,1979
+211610,Rydalmere Station,50814.5,1979
+211710,Telopea Station,200452.5,1979
+211720,Dundas Station,111916.5,1979
+211810,Carlingford Station,151197.0,1979
+211910,Beecroft Station,610631.5,1979
+211920,Cheltenham Station,185064.5,1979
+212010,Thornleigh Station,337667.0,1979
+212020,Pennant Hills Station,595172.5,1979
+212110,Epping Station,1441492.0,1979
+212210,Eastwood Station,1403603.5,1979
+213010,Summer Hill Station,1083110.5,1979
+213110,Ashfield Station,1945875.0,1979
+213210,Croydon Station,643954.5,1979
+213410,Burwood Station,2646032.5,1979
+213510,Strathfield Station,3334828.0,1979
+213710,North Strathfield Station,259930.5,1979
+213810,Concord West Station,291410.0,1979
+213820,Rhodes Station,130478.0,1979
+214010,Homebush Station,662944.5,1979
+214020,Flemington Station,603458.5,1979
+214110,Lidcombe Station,1660283.0,1979
+214120,Berala Station,637291.0,1979
+214210,Camellia Station,22327.5,1979
+214230,Clyde Station,210416.5,1979
+214240,Granville Station,1642950.5,1979
+214310,Regents Park Station,502045.0,1979
+214320,Birrong Station,297657.5,1979
+214410,Auburn Station,1655011.0,1979
+214510,Westmead Station,485814.0,1979
+214520,Wentworthville Station,899952.5,1979
+214530,Pendle Hill Station,660864.5,1979
+214610,Toongabbie Station,663087.0,1979
+214710,Seven Hills Station,1522047.0,1979
+214810,Blacktown Station,2853846.0,1979
+214820,Marayong Station,300552.0,1979
+215010,Harris Park Station,327942.0,1979
+215020,Parramatta Station,2573165.0,1979
+216010,Merrylands Station,1476370.0,1979
+216110,Guildford Station,863556.5,1979
+216120,Yennora Station,235627.5,1979
+216210,Sefton Station,264344.5,1979
+216220,Chester Hill Station,638254.0,1979
+216310,Leightonfield Station,177736.5,1979
+216320,Villawood Station,277732.0,1979
+216330,Carramar Station,296993.5,1979
+216510,Fairfield Station,1972964.0,1979
+216610,Canley Vale Station,678326.5,1979
+216620,Cabramatta Station,2257193.5,1979
+216710,Glenfield Station,203337.0,1979
+217010,Warwick Farm Station,412164.5,1979
+217020,Liverpool Station,2565614.0,1979
+217030,Casula Station,,1979
+217310,Holsworthy Station,,1979
+219210,Belmore Station,1024509.0,1979
+219310,Hurlstone Park Station,483893.0,1979
+219320,Canterbury Station,692374.0,1979
+219410,Campsie Station,1721633.0,1979
+219510,Lakemba Station,1451992.0,1979
+219520,Wiley Park Station,816219.0,1979
+219610,Punchbowl Station,1289767.5,1979
+219910,Yagoona Station,788453.0,1979
+220010,Bankstown Station,2051260.0,1979
+220310,Dulwich Hill Station,659172.5,1979
+220410,Marrickville Station,811932.5,1979
+220520,Arncliffe Station,706099.0,1979
+220530,Turrella Station,166979.5,1979
+220710,Bardwell Park Station,338327.0,1979
+220720,Bexley North Station,426447.0,1979
+220810,Kingsgrove Station,661725.5,1979
+220910,Beverly Hills Station,593745.0,1979
+220920,Narwee Station,596331.0,1979
+221010,Riverwood Station,953468.5,1979
+221110,Padstow Station,825476.0,1979
+221210,Revesby Station,927099.0,1979
+221310,Panania Station,730121.5,1979
+221320,East Hills Station,349471.5,1979
+221610,Banksia Station,438705.5,1979
+221620,Rockdale Station,2149327.5,1979
+221710,Kogarah Station,1828565.0,1979
+221810,Carlton Station,607426.0,1979
+222010,Hurstville Station,2560015.5,1979
+222020,Allawah Station,496080.0,1979
+222210,Penshurst Station,802611.0,1979
+222310,Mortdale Station,1122603.0,1979
+222320,Oatley Station,571560.0,1979
+222610,Como Station,444737.0,1979
+222620,Jannali Station,1002886.5,1979
+222710,Gymea Station,820798.5,1979
+222810,Miranda Station,721928.0,1979
+222910,Caringbah Station,958124.5,1979
+223010,Woolooware Station,318660.5,1979
+223020,Cronulla Station,803430.5,1979
+223210,Sutherland Station,1219932.0,1979
+223220,Loftus Station,114917.0,1979
+223230,Kirrawee Station,384812.5,1979
+223310,Engadine Station,427125.5,1979
+223320,Heathcote Station,169270.0,1979
+256010,Leumeah Station,348870.5,1979
+256020,Campbelltown Station,1004641.5,1979
+256030,Macarthur Station,,1979
+256410,Macquarie Fields Station,333109.5,1979
+256510,Ingleburn Station,386597.0,1979
+256610,Minto Station,215864.5,1979
+274710,Werrington Station,246932.0,1979
+274720,Kingswood Station,502864.0,1979
+275010,Penrith Station,1224433.0,1979
+275020,Emu Plains Station,350945.5,1979
+275310,East Richmond Station,32253.0,1979
+275320,Richmond Station,160407.0,1979
+275610,Mulgrave Station,15162.5,1979
+275620,Windsor Station,175076.5,1979
+275630,Clarendon Station,5750.5,1979
+276010,St Marys Station,1413596.5,1979
+276220,Schofields Station,129531.0,1979
+276310,Quakers Hill Station,179197.0,1979
+276510,Riverstone Station,323485.0,1979
+276520,Vineyard Station,,1979
+276610,Rooty Hill Station,362555.0,1979
+276710,Doonside Station,402979.5,1979
+277010,Mount Druitt Station,1564984.0,1979
+200020,Circular Quay Station,1979121.5,1980
+200030,Martin Place Station,3127673.0,1980
+200040,Museum Station,788513.5,1980
+200050,St James Station,826859.5,1980
+200060,Central Station,7426894.0,1980
+200070,Town Hall Station,5978528.5,1980
+200080,Wynyard Station,5261545.5,1980
+201110,Kings Cross Station,3079370.0,1980
+201510,Redfern Station,1970154.5,1980
+201520,Macdonaldtown Station,141490.0,1980
+202210,Bondi Junction Station,3767016.5,1980
+202710,Edgecliff Station,1559995.0,1980
+204210,Newtown Station,991206.5,1980
+204310,Erskineville Station,596903.0,1980
+204410,St Peters Station,708918.0,1980
+204420,Sydenham Station,1049661.5,1980
+204430,Tempe Station,532022.0,1980
+204810,Stanmore Station,866295.0,1980
+204910,Petersham Station,730360.5,1980
+204920,Lewisham Station,478929.5,1980
+206010,North Sydney Station,2119017.5,1980
+206020,Waverton Station,587414.0,1980
+206110,Milsons Point Station,1554112.0,1980
+206410,Artarmon Station,1166165.5,1980
+206510,Wollstonecraft Station,696673.0,1980
+206520,St Leonards Station,1624761.5,1980
+206710,Chatswood Station,2856560.0,1980
+206910,Roseville Station,688834.5,1980
+207010,Lindfield Station,930508.0,1980
+207110,Killara Station,544071.0,1980
+207210,Gordon Station,1233108.0,1980
+207310,Pymble Station,794536.5,1980
+207410,Turramurra Station,988081.0,1980
+207420,Warrawee Station,278163.0,1980
+207610,Wahroonga Station,654035.0,1980
+207620,Normanhurst Station,231043.0,1980
+207710,Waitara Station,559637.5,1980
+207720,Hornsby Station,1749494.0,1980
+207730,Asquith Station,208224.5,1980
+207910,Mount Colah Station,138146.5,1980
+208010,Mount Kuring-Gai Station,87821.5,1980
+208110,Berowra Station,213644.0,1980
+211410,Denistone Station,153984.0,1980
+211420,West Ryde Station,1130275.5,1980
+211430,Meadowbank Station,591622.5,1980
+211610,Rydalmere Station,55205.0,1980
+211710,Telopea Station,193149.0,1980
+211720,Dundas Station,110786.5,1980
+211810,Carlingford Station,155607.5,1980
+211910,Beecroft Station,616717.0,1980
+211920,Cheltenham Station,176605.0,1980
+212010,Thornleigh Station,340375.0,1980
+212020,Pennant Hills Station,597834.0,1980
+212110,Epping Station,1467862.0,1980
+212210,Eastwood Station,1472390.5,1980
+213010,Summer Hill Station,1102591.5,1980
+213110,Ashfield Station,2044711.5,1980
+213210,Croydon Station,640540.0,1980
+213410,Burwood Station,2578108.0,1980
+213510,Strathfield Station,3304197.5,1980
+213710,North Strathfield Station,266103.0,1980
+213810,Concord West Station,285942.5,1980
+213820,Rhodes Station,130671.5,1980
+214010,Homebush Station,653186.5,1980
+214020,Flemington Station,640942.0,1980
+214110,Lidcombe Station,1664580.5,1980
+214120,Berala Station,644200.5,1980
+214210,Camellia Station,22563.5,1980
+214230,Clyde Station,214934.5,1980
+214240,Granville Station,1642777.5,1980
+214310,Regents Park Station,510668.0,1980
+214320,Birrong Station,302425.5,1980
+214410,Auburn Station,1663134.0,1980
+214510,Westmead Station,521988.0,1980
+214520,Wentworthville Station,901043.5,1980
+214530,Pendle Hill Station,680543.5,1980
+214610,Toongabbie Station,672259.0,1980
+214710,Seven Hills Station,1587974.5,1980
+214810,Blacktown Station,2944841.0,1980
+214820,Marayong Station,332438.5,1980
+215010,Harris Park Station,333457.5,1980
+215020,Parramatta Station,2711715.0,1980
+216010,Merrylands Station,1490463.0,1980
+216110,Guildford Station,828874.0,1980
+216120,Yennora Station,230098.0,1980
+216210,Sefton Station,280484.0,1980
+216220,Chester Hill Station,640152.5,1980
+216310,Leightonfield Station,174573.0,1980
+216320,Villawood Station,284529.0,1980
+216330,Carramar Station,295565.5,1980
+216510,Fairfield Station,2159004.0,1980
+216610,Canley Vale Station,703276.5,1980
+216620,Cabramatta Station,2429394.5,1980
+216710,Glenfield Station,228337.5,1980
+217010,Warwick Farm Station,431850.0,1980
+217020,Liverpool Station,2700678.5,1980
+217030,Casula Station,,1980
+217310,Holsworthy Station,,1980
+219210,Belmore Station,1029239.0,1980
+219310,Hurlstone Park Station,500817.0,1980
+219320,Canterbury Station,709736.5,1980
+219410,Campsie Station,1718453.0,1980
+219510,Lakemba Station,1428037.5,1980
+219520,Wiley Park Station,814374.0,1980
+219610,Punchbowl Station,1248186.5,1980
+219910,Yagoona Station,790733.0,1980
+220010,Bankstown Station,2049451.0,1980
+220310,Dulwich Hill Station,697624.0,1980
+220410,Marrickville Station,871903.0,1980
+220520,Arncliffe Station,707814.0,1980
+220530,Turrella Station,163985.0,1980
+220710,Bardwell Park Station,349804.5,1980
+220720,Bexley North Station,437112.5,1980
+220810,Kingsgrove Station,657191.5,1980
+220910,Beverly Hills Station,607154.0,1980
+220920,Narwee Station,600112.0,1980
+221010,Riverwood Station,967843.0,1980
+221110,Padstow Station,834446.0,1980
+221210,Revesby Station,925931.5,1980
+221310,Panania Station,721041.5,1980
+221320,East Hills Station,351243.0,1980
+221610,Banksia Station,425820.5,1980
+221620,Rockdale Station,2217414.0,1980
+221710,Kogarah Station,1797630.5,1980
+221810,Carlton Station,636837.0,1980
+222010,Hurstville Station,2590848.0,1980
+222020,Allawah Station,487601.5,1980
+222210,Penshurst Station,817977.5,1980
+222310,Mortdale Station,1133788.0,1980
+222320,Oatley Station,581295.5,1980
+222610,Como Station,461882.0,1980
+222620,Jannali Station,1003879.5,1980
+222710,Gymea Station,809737.0,1980
+222810,Miranda Station,737221.5,1980
+222910,Caringbah Station,951899.0,1980
+223010,Woolooware Station,335604.5,1980
+223020,Cronulla Station,814728.0,1980
+223210,Sutherland Station,1193146.5,1980
+223220,Loftus Station,149080.0,1980
+223230,Kirrawee Station,386999.0,1980
+223310,Engadine Station,505181.0,1980
+223320,Heathcote Station,205989.5,1980
+256010,Leumeah Station,390351.0,1980
+256020,Campbelltown Station,1107655.0,1980
+256030,Macarthur Station,,1980
+256410,Macquarie Fields Station,382949.0,1980
+256510,Ingleburn Station,445266.5,1980
+256610,Minto Station,296745.0,1980
+274710,Werrington Station,288426.0,1980
+274720,Kingswood Station,587477.0,1980
+275010,Penrith Station,1373846.0,1980
+275020,Emu Plains Station,388634.5,1980
+275310,East Richmond Station,38518.5,1980
+275320,Richmond Station,179943.5,1980
+275610,Mulgrave Station,18469.0,1980
+275620,Windsor Station,191905.0,1980
+275630,Clarendon Station,7542.0,1980
+276010,St Marys Station,1567000.5,1980
+276220,Schofields Station,134136.0,1980
+276310,Quakers Hill Station,188033.0,1980
+276510,Riverstone Station,356414.5,1980
+276520,Vineyard Station,,1980
+276610,Rooty Hill Station,380181.0,1980
+276710,Doonside Station,239745.0,1980
+277010,Mount Druitt Station,1753972.0,1980
+200020,Circular Quay Station,2088447.0,1981
+200030,Martin Place Station,3537139.5,1981
+200040,Museum Station,830118.5,1981
+200050,St James Station,794097.0,1981
+200060,Central Station,7452070.5,1981
+200070,Town Hall Station,6282210.0,1981
+200080,Wynyard Station,5242737.0,1981
+201110,Kings Cross Station,3175181.5,1981
+201510,Redfern Station,2092070.0,1981
+201520,Macdonaldtown Station,148090.5,1981
+202210,Bondi Junction Station,4308114.0,1981
+202710,Edgecliff Station,1971020.0,1981
+204210,Newtown Station,1131312.5,1981
+204310,Erskineville Station,592997.5,1981
+204410,St Peters Station,696610.5,1981
+204420,Sydenham Station,1087824.0,1981
+204430,Tempe Station,548483.0,1981
+204810,Stanmore Station,915635.5,1981
+204910,Petersham Station,770093.5,1981
+204920,Lewisham Station,499477.5,1981
+206010,North Sydney Station,2209605.0,1981
+206020,Waverton Station,597610.0,1981
+206110,Milsons Point Station,1532284.0,1981
+206410,Artarmon Station,1218169.5,1981
+206510,Wollstonecraft Station,718899.5,1981
+206520,St Leonards Station,1709696.5,1981
+206710,Chatswood Station,2871567.5,1981
+206910,Roseville Station,678897.0,1981
+207010,Lindfield Station,910947.5,1981
+207110,Killara Station,537805.5,1981
+207210,Gordon Station,1227662.0,1981
+207310,Pymble Station,767563.5,1981
+207410,Turramurra Station,985825.0,1981
+207420,Warrawee Station,283688.0,1981
+207610,Wahroonga Station,647882.0,1981
+207620,Normanhurst Station,240494.0,1981
+207710,Waitara Station,562991.5,1981
+207720,Hornsby Station,1864573.5,1981
+207730,Asquith Station,200745.0,1981
+207910,Mount Colah Station,138432.0,1981
+208010,Mount Kuring-Gai Station,86760.0,1981
+208110,Berowra Station,214449.5,1981
+211410,Denistone Station,145389.5,1981
+211420,West Ryde Station,1121511.0,1981
+211430,Meadowbank Station,604240.5,1981
+211610,Rydalmere Station,57102.5,1981
+211710,Telopea Station,188799.5,1981
+211720,Dundas Station,103309.0,1981
+211810,Carlingford Station,146406.5,1981
+211910,Beecroft Station,614386.5,1981
+211920,Cheltenham Station,165813.0,1981
+212010,Thornleigh Station,353497.0,1981
+212020,Pennant Hills Station,596686.0,1981
+212110,Epping Station,1481239.0,1981
+212210,Eastwood Station,1494646.0,1981
+213010,Summer Hill Station,1144090.5,1981
+213110,Ashfield Station,2152319.0,1981
+213210,Croydon Station,641386.0,1981
+213410,Burwood Station,2724756.5,1981
+213510,Strathfield Station,3066290.0,1981
+213710,North Strathfield Station,268727.5,1981
+213810,Concord West Station,272500.5,1981
+213820,Rhodes Station,130284.0,1981
+214010,Homebush Station,631183.0,1981
+214020,Flemington Station,682556.0,1981
+214110,Lidcombe Station,1657309.5,1981
+214120,Berala Station,621136.5,1981
+214210,Camellia Station,22113.0,1981
+214230,Clyde Station,210445.5,1981
+214240,Granville Station,1624766.0,1981
+214310,Regents Park Station,498198.5,1981
+214320,Birrong Station,294856.5,1981
+214410,Auburn Station,1637864.0,1981
+214510,Westmead Station,587854.0,1981
+214520,Wentworthville Station,843170.5,1981
+214530,Pendle Hill Station,664156.0,1981
+214610,Toongabbie Station,672703.5,1981
+214710,Seven Hills Station,1543408.0,1981
+214810,Blacktown Station,2966774.5,1981
+214820,Marayong Station,347047.0,1981
+215010,Harris Park Station,342488.5,1981
+215020,Parramatta Station,2772077.5,1981
+216010,Merrylands Station,1446384.0,1981
+216110,Guildford Station,802995.0,1981
+216120,Yennora Station,227942.5,1981
+216210,Sefton Station,277150.5,1981
+216220,Chester Hill Station,614817.5,1981
+216310,Leightonfield Station,174419.0,1981
+216320,Villawood Station,288612.0,1981
+216330,Carramar Station,299152.0,1981
+216510,Fairfield Station,2233180.5,1981
+216610,Canley Vale Station,698173.5,1981
+216620,Cabramatta Station,2550020.0,1981
+216710,Glenfield Station,243049.0,1981
+217010,Warwick Farm Station,436346.0,1981
+217020,Liverpool Station,2688778.5,1981
+217030,Casula Station,,1981
+217310,Holsworthy Station,,1981
+219210,Belmore Station,1036747.0,1981
+219310,Hurlstone Park Station,523546.0,1981
+219320,Canterbury Station,730582.0,1981
+219410,Campsie Station,1755197.0,1981
+219510,Lakemba Station,1372228.5,1981
+219520,Wiley Park Station,779879.0,1981
+219610,Punchbowl Station,1168472.5,1981
+219910,Yagoona Station,760499.0,1981
+220010,Bankstown Station,2059573.5,1981
+220310,Dulwich Hill Station,773020.5,1981
+220410,Marrickville Station,959889.0,1981
+220520,Arncliffe Station,729491.0,1981
+220530,Turrella Station,168797.5,1981
+220710,Bardwell Park Station,343738.5,1981
+220720,Bexley North Station,435412.5,1981
+220810,Kingsgrove Station,664008.0,1981
+220910,Beverly Hills Station,581671.0,1981
+220920,Narwee Station,590623.0,1981
+221010,Riverwood Station,935683.0,1981
+221110,Padstow Station,841338.5,1981
+221210,Revesby Station,889526.0,1981
+221310,Panania Station,679336.0,1981
+221320,East Hills Station,325969.0,1981
+221610,Banksia Station,410717.0,1981
+221620,Rockdale Station,2342865.0,1981
+221710,Kogarah Station,1889337.0,1981
+221810,Carlton Station,647040.0,1981
+222010,Hurstville Station,2641437.0,1981
+222020,Allawah Station,472627.5,1981
+222210,Penshurst Station,807222.0,1981
+222310,Mortdale Station,1115847.5,1981
+222320,Oatley Station,574513.0,1981
+222610,Como Station,435679.0,1981
+222620,Jannali Station,1006790.0,1981
+222710,Gymea Station,756311.5,1981
+222810,Miranda Station,732821.5,1981
+222910,Caringbah Station,962393.0,1981
+223010,Woolooware Station,345749.5,1981
+223020,Cronulla Station,838949.0,1981
+223210,Sutherland Station,1145204.5,1981
+223220,Loftus Station,192017.0,1981
+223230,Kirrawee Station,389332.5,1981
+223310,Engadine Station,592218.0,1981
+223320,Heathcote Station,247370.5,1981
+256010,Leumeah Station,434712.5,1981
+256020,Campbelltown Station,1169551.5,1981
+256030,Macarthur Station,,1981
+256410,Macquarie Fields Station,406866.5,1981
+256510,Ingleburn Station,501411.0,1981
+256610,Minto Station,388633.0,1981
+274710,Werrington Station,314175.5,1981
+274720,Kingswood Station,668148.0,1981
+275010,Penrith Station,1511170.5,1981
+275020,Emu Plains Station,419724.5,1981
+275310,East Richmond Station,38308.0,1981
+275320,Richmond Station,184786.0,1981
+275610,Mulgrave Station,20743.5,1981
+275620,Windsor Station,199644.0,1981
+275630,Clarendon Station,7699.0,1981
+276010,St Marys Station,1700700.5,1981
+276220,Schofields Station,132953.5,1981
+276310,Quakers Hill Station,186092.5,1981
+276510,Riverstone Station,372909.5,1981
+276520,Vineyard Station,,1981
+276610,Rooty Hill Station,388484.5,1981
+276710,Doonside Station,238504.5,1981
+277010,Mount Druitt Station,1866729.0,1981
+200020,Circular Quay Station,1691922.5,1982
+200030,Martin Place Station,3208474.5,1982
+200040,Museum Station,658845.0,1982
+200050,St James Station,629702.5,1982
+200060,Central Station,6526581.5,1982
+200070,Town Hall Station,5366858.0,1982
+200080,Wynyard Station,4356318.0,1982
+201110,Kings Cross Station,2915028.5,1982
+201510,Redfern Station,1937623.5,1982
+201520,Macdonaldtown Station,141001.0,1982
+202210,Bondi Junction Station,4241484.0,1982
+202710,Edgecliff Station,1936744.5,1982
+204210,Newtown Station,1040418.0,1982
+204310,Erskineville Station,557389.5,1982
+204410,St Peters Station,624605.0,1982
+204420,Sydenham Station,1041011.5,1982
+204430,Tempe Station,557926.0,1982
+204810,Stanmore Station,899945.0,1982
+204910,Petersham Station,738717.5,1982
+204920,Lewisham Station,484960.5,1982
+206010,North Sydney Station,1956553.5,1982
+206020,Waverton Station,603080.5,1982
+206110,Milsons Point Station,1477701.0,1982
+206410,Artarmon Station,1271389.0,1982
+206510,Wollstonecraft Station,750539.5,1982
+206520,St Leonards Station,1590699.5,1982
+206710,Chatswood Station,2817948.5,1982
+206910,Roseville Station,716099.0,1982
+207010,Lindfield Station,944924.5,1982
+207110,Killara Station,592469.5,1982
+207210,Gordon Station,1328074.0,1982
+207310,Pymble Station,805798.5,1982
+207410,Turramurra Station,1082176.0,1982
+207420,Warrawee Station,316150.0,1982
+207610,Wahroonga Station,678991.5,1982
+207620,Normanhurst Station,256655.0,1982
+207710,Waitara Station,594553.5,1982
+207720,Hornsby Station,1962869.0,1982
+207730,Asquith Station,205778.0,1982
+207910,Mount Colah Station,135680.0,1982
+208010,Mount Kuring-Gai Station,82267.5,1982
+208110,Berowra Station,211657.0,1982
+211410,Denistone Station,146967.5,1982
+211420,West Ryde Station,1117002.0,1982
+211430,Meadowbank Station,605180.5,1982
+211610,Rydalmere Station,53814.0,1982
+211710,Telopea Station,185615.0,1982
+211720,Dundas Station,97760.5,1982
+211810,Carlingford Station,146204.5,1982
+211910,Beecroft Station,685465.0,1982
+211920,Cheltenham Station,175635.5,1982
+212010,Thornleigh Station,382937.5,1982
+212020,Pennant Hills Station,644806.0,1982
+212110,Epping Station,1545842.5,1982
+212210,Eastwood Station,1560926.0,1982
+213010,Summer Hill Station,1144258.5,1982
+213110,Ashfield Station,2130332.5,1982
+213210,Croydon Station,636140.5,1982
+213410,Burwood Station,2644308.5,1982
+213510,Strathfield Station,3071635.5,1982
+213710,North Strathfield Station,260153.0,1982
+213810,Concord West Station,279258.5,1982
+213820,Rhodes Station,126540.0,1982
+214010,Homebush Station,594789.5,1982
+214020,Flemington Station,640057.0,1982
+214110,Lidcombe Station,1599954.0,1982
+214120,Berala Station,625421.0,1982
+214210,Camellia Station,17564.0,1982
+214230,Clyde Station,196309.0,1982
+214240,Granville Station,1589914.0,1982
+214310,Regents Park Station,487416.5,1982
+214320,Birrong Station,279246.5,1982
+214410,Auburn Station,1593741.5,1982
+214510,Westmead Station,636687.5,1982
+214520,Wentworthville Station,813350.5,1982
+214530,Pendle Hill Station,649702.5,1982
+214610,Toongabbie Station,682343.0,1982
+214710,Seven Hills Station,1519663.0,1982
+214810,Blacktown Station,3029578.0,1982
+214820,Marayong Station,344089.5,1982
+215010,Harris Park Station,335129.0,1982
+215020,Parramatta Station,2802632.0,1982
+216010,Merrylands Station,1435935.5,1982
+216110,Guildford Station,788249.0,1982
+216120,Yennora Station,204261.5,1982
+216210,Sefton Station,247845.0,1982
+216220,Chester Hill Station,619696.0,1982
+216310,Leightonfield Station,149771.5,1982
+216320,Villawood Station,297710.0,1982
+216330,Carramar Station,290166.5,1982
+216510,Fairfield Station,2259188.5,1982
+216610,Canley Vale Station,663672.0,1982
+216620,Cabramatta Station,2549158.0,1982
+216710,Glenfield Station,260957.0,1982
+217010,Warwick Farm Station,444759.0,1982
+217020,Liverpool Station,2645219.0,1982
+217030,Casula Station,,1982
+217310,Holsworthy Station,,1982
+219210,Belmore Station,1032215.5,1982
+219310,Hurlstone Park Station,517169.5,1982
+219320,Canterbury Station,673371.0,1982
+219410,Campsie Station,1705566.0,1982
+219510,Lakemba Station,1346286.0,1982
+219520,Wiley Park Station,760522.5,1982
+219610,Punchbowl Station,1130911.5,1982
+219910,Yagoona Station,748329.0,1982
+220010,Bankstown Station,2049679.5,1982
+220310,Dulwich Hill Station,746916.0,1982
+220410,Marrickville Station,907763.0,1982
+220520,Arncliffe Station,720042.5,1982
+220530,Turrella Station,169587.0,1982
+220710,Bardwell Park Station,345183.0,1982
+220720,Bexley North Station,433914.5,1982
+220810,Kingsgrove Station,664087.0,1982
+220910,Beverly Hills Station,576546.0,1982
+220920,Narwee Station,596558.0,1982
+221010,Riverwood Station,930266.0,1982
+221110,Padstow Station,885067.5,1982
+221210,Revesby Station,907862.0,1982
+221310,Panania Station,687077.0,1982
+221320,East Hills Station,314014.0,1982
+221610,Banksia Station,388473.5,1982
+221620,Rockdale Station,2375954.5,1982
+221710,Kogarah Station,1911468.5,1982
+221810,Carlton Station,652275.0,1982
+222010,Hurstville Station,2749918.5,1982
+222020,Allawah Station,481063.5,1982
+222210,Penshurst Station,800907.5,1982
+222310,Mortdale Station,1173012.0,1982
+222320,Oatley Station,604844.5,1982
+222610,Como Station,431171.0,1982
+222620,Jannali Station,1070651.5,1982
+222710,Gymea Station,777406.0,1982
+222810,Miranda Station,732442.0,1982
+222910,Caringbah Station,970755.0,1982
+223010,Woolooware Station,351704.5,1982
+223020,Cronulla Station,876032.5,1982
+223210,Sutherland Station,1237146.5,1982
+223220,Loftus Station,214969.5,1982
+223230,Kirrawee Station,418466.5,1982
+223310,Engadine Station,644128.5,1982
+223320,Heathcote Station,266545.0,1982
+256010,Leumeah Station,452639.5,1982
+256020,Campbelltown Station,1256845.0,1982
+256030,Macarthur Station,,1982
+256410,Macquarie Fields Station,415393.5,1982
+256510,Ingleburn Station,544786.5,1982
+256610,Minto Station,466552.5,1982
+274710,Werrington Station,328928.0,1982
+274720,Kingswood Station,735414.0,1982
+275010,Penrith Station,1621918.0,1982
+275020,Emu Plains Station,450405.5,1982
+275310,East Richmond Station,35221.0,1982
+275320,Richmond Station,189090.0,1982
+275610,Mulgrave Station,23490.0,1982
+275620,Windsor Station,205011.5,1982
+275630,Clarendon Station,7638.0,1982
+276010,St Marys Station,1810025.0,1982
+276220,Schofields Station,133266.0,1982
+276310,Quakers Hill Station,185623.0,1982
+276510,Riverstone Station,386172.5,1982
+276520,Vineyard Station,,1982
+276610,Rooty Hill Station,384701.0,1982
+276710,Doonside Station,419585.0,1982
+277010,Mount Druitt Station,1958225.5,1982
+200020,Circular Quay Station,1284195.5,1983
+200030,Martin Place Station,2788584.0,1983
+200040,Museum Station,467733.5,1983
+200050,St James Station,457035.0,1983
+200060,Central Station,5587467.5,1983
+200070,Town Hall Station,4229455.0,1983
+200080,Wynyard Station,3384409.5,1983
+201110,Kings Cross Station,2603667.5,1983
+201510,Redfern Station,1644378.0,1983
+201520,Macdonaldtown Station,116131.0,1983
+202210,Bondi Junction Station,3892734.5,1983
+202710,Edgecliff Station,1867302.0,1983
+204210,Newtown Station,854447.5,1983
+204310,Erskineville Station,499141.0,1983
+204410,St Peters Station,524705.5,1983
+204420,Sydenham Station,940057.5,1983
+204430,Tempe Station,529777.5,1983
+204810,Stanmore Station,802820.0,1983
+204910,Petersham Station,653843.0,1983
+204920,Lewisham Station,436706.5,1983
+206010,North Sydney Station,1640113.5,1983
+206020,Waverton Station,591466.5,1983
+206110,Milsons Point Station,1358398.5,1983
+206410,Artarmon Station,1292994.0,1983
+206510,Wollstonecraft Station,757329.0,1983
+206520,St Leonards Station,1423917.5,1983
+206710,Chatswood Station,2701451.0,1983
+206910,Roseville Station,713511.5,1983
+207010,Lindfield Station,949270.5,1983
+207110,Killara Station,618336.0,1983
+207210,Gordon Station,1380352.5,1983
+207310,Pymble Station,839418.5,1983
+207410,Turramurra Station,1136430.5,1983
+207420,Warrawee Station,332100.0,1983
+207610,Wahroonga Station,702200.0,1983
+207620,Normanhurst Station,236902.0,1983
+207710,Waitara Station,586659.5,1983
+207720,Hornsby Station,1981115.0,1983
+207730,Asquith Station,193952.5,1983
+207910,Mount Colah Station,125889.5,1983
+208010,Mount Kuring-Gai Station,79269.5,1983
+208110,Berowra Station,226761.0,1983
+211410,Denistone Station,132425.5,1983
+211420,West Ryde Station,1080649.0,1983
+211430,Meadowbank Station,562985.5,1983
+211610,Rydalmere Station,48338.5,1983
+211710,Telopea Station,169476.0,1983
+211720,Dundas Station,89972.0,1983
+211810,Carlingford Station,139283.5,1983
+211910,Beecroft Station,713945.0,1983
+211920,Cheltenham Station,171234.0,1983
+212010,Thornleigh Station,376776.5,1983
+212020,Pennant Hills Station,671930.0,1983
+212110,Epping Station,1580362.0,1983
+212210,Eastwood Station,1568840.0,1983
+213010,Summer Hill Station,1084860.5,1983
+213110,Ashfield Station,2024798.0,1983
+213210,Croydon Station,601088.0,1983
+213410,Burwood Station,2508237.5,1983
+213510,Strathfield Station,3055482.5,1983
+213710,North Strathfield Station,241468.5,1983
+213810,Concord West Station,271439.0,1983
+213820,Rhodes Station,121051.5,1983
+214010,Homebush Station,540390.5,1983
+214020,Flemington Station,543854.0,1983
+214110,Lidcombe Station,1497608.0,1983
+214120,Berala Station,618759.0,1983
+214210,Camellia Station,12588.0,1983
+214230,Clyde Station,175045.5,1983
+214240,Granville Station,1507480.5,1983
+214310,Regents Park Station,459905.5,1983
+214320,Birrong Station,254188.5,1983
+214410,Auburn Station,1485920.5,1983
+214510,Westmead Station,622033.5,1983
+214520,Wentworthville Station,771932.5,1983
+214530,Pendle Hill Station,606893.5,1983
+214610,Toongabbie Station,653263.5,1983
+214710,Seven Hills Station,1463003.0,1983
+214810,Blacktown Station,2892249.0,1983
+214820,Marayong Station,314179.0,1983
+215010,Harris Park Station,288598.5,1983
+215020,Parramatta Station,2813703.0,1983
+216010,Merrylands Station,1380703.0,1983
+216110,Guildford Station,759415.5,1983
+216120,Yennora Station,162284.0,1983
+216210,Sefton Station,221213.5,1983
+216220,Chester Hill Station,601140.0,1983
+216310,Leightonfield Station,103162.5,1983
+216320,Villawood Station,273791.0,1983
+216330,Carramar Station,263478.5,1983
+216510,Fairfield Station,2198929.5,1983
+216610,Canley Vale Station,587742.5,1983
+216620,Cabramatta Station,2432223.5,1983
+216710,Glenfield Station,264570.5,1983
+217010,Warwick Farm Station,442906.5,1983
+217020,Liverpool Station,2608888.0,1983
+217030,Casula Station,,1983
+217310,Holsworthy Station,,1983
+219210,Belmore Station,1006097.0,1983
+219310,Hurlstone Park Station,469708.5,1983
+219320,Canterbury Station,600174.5,1983
+219410,Campsie Station,1607669.5,1983
+219510,Lakemba Station,1275977.0,1983
+219520,Wiley Park Station,716209.5,1983
+219610,Punchbowl Station,1077161.5,1983
+219910,Yagoona Station,720284.5,1983
+220010,Bankstown Station,1934642.0,1983
+220310,Dulwich Hill Station,663031.0,1983
+220410,Marrickville Station,805663.5,1983
+220520,Arncliffe Station,682533.5,1983
+220530,Turrella Station,154469.0,1983
+220710,Bardwell Park Station,323292.0,1983
+220720,Bexley North Station,431026.5,1983
+220810,Kingsgrove Station,661655.5,1983
+220910,Beverly Hills Station,542762.5,1983
+220920,Narwee Station,567560.0,1983
+221010,Riverwood Station,925726.0,1983
+221110,Padstow Station,892054.0,1983
+221210,Revesby Station,897246.0,1983
+221310,Panania Station,710758.0,1983
+221320,East Hills Station,293782.5,1983
+221610,Banksia Station,347392.0,1983
+221620,Rockdale Station,2293529.0,1983
+221710,Kogarah Station,1890714.0,1983
+221810,Carlton Station,622982.0,1983
+222010,Hurstville Station,2759306.0,1983
+222020,Allawah Station,471783.0,1983
+222210,Penshurst Station,765824.5,1983
+222310,Mortdale Station,1214013.5,1983
+222320,Oatley Station,595868.0,1983
+222610,Como Station,418853.5,1983
+222620,Jannali Station,1062437.0,1983
+222710,Gymea Station,781558.0,1983
+222810,Miranda Station,708887.0,1983
+222910,Caringbah Station,924024.0,1983
+223010,Woolooware Station,326121.0,1983
+223020,Cronulla Station,846943.5,1983
+223210,Sutherland Station,1319032.0,1983
+223220,Loftus Station,230091.0,1983
+223230,Kirrawee Station,426976.0,1983
+223310,Engadine Station,653225.0,1983
+223320,Heathcote Station,271608.0,1983
+256010,Leumeah Station,431573.5,1983
+256020,Campbelltown Station,1372795.5,1983
+256030,Macarthur Station,,1983
+256410,Macquarie Fields Station,401721.5,1983
+256510,Ingleburn Station,570287.5,1983
+256610,Minto Station,510893.0,1983
+274710,Werrington Station,308237.0,1983
+274720,Kingswood Station,743631.5,1983
+275010,Penrith Station,1664166.5,1983
+275020,Emu Plains Station,523576.5,1983
+275310,East Richmond Station,31807.5,1983
+275320,Richmond Station,189960.0,1983
+275610,Mulgrave Station,22874.5,1983
+275620,Windsor Station,202482.0,1983
+275630,Clarendon Station,8117.0,1983
+276010,St Marys Station,1792021.5,1983
+276220,Schofields Station,128447.5,1983
+276310,Quakers Hill Station,184451.5,1983
+276510,Riverstone Station,379535.5,1983
+276520,Vineyard Station,,1983
+276610,Rooty Hill Station,364726.0,1983
+276710,Doonside Station,402114.0,1983
+277010,Mount Druitt Station,1929202.5,1983
+200020,Circular Quay Station,1284873.0,1984
+200030,Martin Place Station,2668132.5,1984
+200040,Museum Station,485677.5,1984
+200050,St James Station,461799.5,1984
+200060,Central Station,5620102.5,1984
+200070,Town Hall Station,4017007.0,1984
+200080,Wynyard Station,3423553.5,1984
+201110,Kings Cross Station,2512727.0,1984
+201510,Redfern Station,1536925.0,1984
+201520,Macdonaldtown Station,87102.5,1984
+202210,Bondi Junction Station,3689334.0,1984
+202710,Edgecliff Station,1813609.5,1984
+204210,Newtown Station,827022.5,1984
+204310,Erskineville Station,480239.5,1984
+204410,St Peters Station,491890.5,1984
+204420,Sydenham Station,888470.0,1984
+204430,Tempe Station,502632.0,1984
+204810,Stanmore Station,736108.0,1984
+204910,Petersham Station,620155.5,1984
+204920,Lewisham Station,416085.5,1984
+206010,North Sydney Station,1609762.0,1984
+206020,Waverton Station,562803.5,1984
+206110,Milsons Point Station,1299459.0,1984
+206410,Artarmon Station,1288863.5,1984
+206510,Wollstonecraft Station,725194.5,1984
+206520,St Leonards Station,1429080.0,1984
+206710,Chatswood Station,2629832.5,1984
+206910,Roseville Station,673877.5,1984
+207010,Lindfield Station,907686.5,1984
+207110,Killara Station,572272.0,1984
+207210,Gordon Station,1345070.5,1984
+207310,Pymble Station,811720.5,1984
+207410,Turramurra Station,1092476.5,1984
+207420,Warrawee Station,312559.0,1984
+207610,Wahroonga Station,661103.0,1984
+207620,Normanhurst Station,214554.5,1984
+207710,Waitara Station,546016.5,1984
+207720,Hornsby Station,1908838.5,1984
+207730,Asquith Station,178216.0,1984
+207910,Mount Colah Station,124109.5,1984
+208010,Mount Kuring-Gai Station,79455.0,1984
+208110,Berowra Station,264553.5,1984
+211410,Denistone Station,107993.0,1984
+211420,West Ryde Station,1055212.0,1984
+211430,Meadowbank Station,535426.5,1984
+211610,Rydalmere Station,44953.0,1984
+211710,Telopea Station,157676.5,1984
+211720,Dundas Station,86098.0,1984
+211810,Carlingford Station,134407.5,1984
+211910,Beecroft Station,679472.5,1984
+211920,Cheltenham Station,163407.5,1984
+212010,Thornleigh Station,359571.0,1984
+212020,Pennant Hills Station,673942.5,1984
+212110,Epping Station,1556685.0,1984
+212210,Eastwood Station,1473252.0,1984
+213010,Summer Hill Station,1022857.0,1984
+213110,Ashfield Station,1993660.5,1984
+213210,Croydon Station,557100.0,1984
+213410,Burwood Station,2389916.0,1984
+213510,Strathfield Station,3029605.0,1984
+213710,North Strathfield Station,231700.5,1984
+213810,Concord West Station,251388.5,1984
+213820,Rhodes Station,115339.0,1984
+214010,Homebush Station,491644.5,1984
+214020,Flemington Station,510301.0,1984
+214110,Lidcombe Station,1402454.5,1984
+214120,Berala Station,591101.5,1984
+214210,Camellia Station,10946.5,1984
+214230,Clyde Station,162073.0,1984
+214240,Granville Station,1420632.5,1984
+214310,Regents Park Station,443642.0,1984
+214320,Birrong Station,224188.5,1984
+214410,Auburn Station,1422166.0,1984
+214510,Westmead Station,607413.5,1984
+214520,Wentworthville Station,726150.5,1984
+214530,Pendle Hill Station,570721.5,1984
+214610,Toongabbie Station,602740.5,1984
+214710,Seven Hills Station,1411054.0,1984
+214810,Blacktown Station,2693257.0,1984
+214820,Marayong Station,285020.5,1984
+215010,Harris Park Station,242991.5,1984
+215020,Parramatta Station,2833902.0,1984
+216010,Merrylands Station,1294277.5,1984
+216110,Guildford Station,730848.0,1984
+216120,Yennora Station,144175.0,1984
+216210,Sefton Station,201118.5,1984
+216220,Chester Hill Station,555300.5,1984
+216310,Leightonfield Station,82800.5,1984
+216320,Villawood Station,253542.5,1984
+216330,Carramar Station,248295.0,1984
+216510,Fairfield Station,2128436.5,1984
+216610,Canley Vale Station,493873.0,1984
+216620,Cabramatta Station,2315957.0,1984
+216710,Glenfield Station,279075.5,1984
+217010,Warwick Farm Station,422820.5,1984
+217020,Liverpool Station,2531052.5,1984
+217030,Casula Station,,1984
+217310,Holsworthy Station,,1984
+219210,Belmore Station,967340.5,1984
+219310,Hurlstone Park Station,447160.5,1984
+219320,Canterbury Station,581852.0,1984
+219410,Campsie Station,1576501.0,1984
+219510,Lakemba Station,1229782.5,1984
+219520,Wiley Park Station,657864.5,1984
+219610,Punchbowl Station,1009699.5,1984
+219910,Yagoona Station,682685.5,1984
+220010,Bankstown Station,1847764.0,1984
+220310,Dulwich Hill Station,636495.0,1984
+220410,Marrickville Station,741147.5,1984
+220520,Arncliffe Station,660374.5,1984
+220530,Turrella Station,141896.5,1984
+220710,Bardwell Park Station,299870.5,1984
+220720,Bexley North Station,410655.5,1984
+220810,Kingsgrove Station,658144.0,1984
+220910,Beverly Hills Station,513595.0,1984
+220920,Narwee Station,534441.0,1984
+221010,Riverwood Station,894301.0,1984
+221110,Padstow Station,874968.5,1984
+221210,Revesby Station,835421.0,1984
+221310,Panania Station,682528.5,1984
+221320,East Hills Station,273510.5,1984
+221610,Banksia Station,316156.0,1984
+221620,Rockdale Station,2250486.0,1984
+221710,Kogarah Station,1865857.0,1984
+221810,Carlton Station,589013.0,1984
+222010,Hurstville Station,2697381.0,1984
+222020,Allawah Station,447127.0,1984
+222210,Penshurst Station,742777.5,1984
+222310,Mortdale Station,1180988.5,1984
+222320,Oatley Station,541539.5,1984
+222610,Como Station,392543.0,1984
+222620,Jannali Station,1008536.5,1984
+222710,Gymea Station,750073.0,1984
+222810,Miranda Station,685913.0,1984
+222910,Caringbah Station,861124.0,1984
+223010,Woolooware Station,296562.0,1984
+223020,Cronulla Station,788834.5,1984
+223210,Sutherland Station,1324964.0,1984
+223220,Loftus Station,235566.0,1984
+223230,Kirrawee Station,406236.0,1984
+223310,Engadine Station,647140.5,1984
+223320,Heathcote Station,276376.0,1984
+256010,Leumeah Station,418794.0,1984
+256020,Campbelltown Station,1458957.0,1984
+256030,Macarthur Station,,1984
+256410,Macquarie Fields Station,390523.5,1984
+256510,Ingleburn Station,594664.5,1984
+256610,Minto Station,507341.0,1984
+274710,Werrington Station,310437.5,1984
+274720,Kingswood Station,743160.0,1984
+275010,Penrith Station,1589134.5,1984
+275020,Emu Plains Station,546564.0,1984
+275310,East Richmond Station,29085.0,1984
+275320,Richmond Station,155721.5,1984
+275610,Mulgrave Station,22186.0,1984
+275620,Windsor Station,187040.0,1984
+275630,Clarendon Station,8810.0,1984
+276010,St Marys Station,1752110.0,1984
+276220,Schofields Station,129141.5,1984
+276310,Quakers Hill Station,183240.0,1984
+276510,Riverstone Station,357841.0,1984
+276520,Vineyard Station,,1984
+276610,Rooty Hill Station,354932.0,1984
+276710,Doonside Station,402788.5,1984
+277010,Mount Druitt Station,1887179.0,1984
+200020,Circular Quay Station,1323234.3333333335,1985
+200030,Martin Place Station,2675324.833333333,1985
+200040,Museum Station,523336.5,1985
+200050,St James Station,473804.5,1985
+200060,Central Station,5672459.833333334,1985
+200070,Town Hall Station,4253600.166666666,1985
+200080,Wynyard Station,3507826.833333333,1985
+201110,Kings Cross Station,2636056.1666666665,1985
+201510,Redfern Station,1573891.1666666665,1985
+201520,Macdonaldtown Station,76805.16666666666,1985
+202210,Bondi Junction Station,3901422.833333333,1985
+202710,Edgecliff Station,1864911.3333333335,1985
+204210,Newtown Station,858515.1666666667,1985
+204310,Erskineville Station,500151.1666666666,1985
+204410,St Peters Station,512998.8333333333,1985
+204420,Sydenham Station,902772.0,1985
+204430,Tempe Station,507530.6666666666,1985
+204810,Stanmore Station,746889.0,1985
+204910,Petersham Station,631931.0,1985
+204920,Lewisham Station,420917.8333333334,1985
+206010,North Sydney Station,1709917.6666666665,1985
+206020,Waverton Station,560989.1666666667,1985
+206110,Milsons Point Station,1344811.1666666665,1985
+206410,Artarmon Station,1364112.6666666665,1985
+206510,Wollstonecraft Station,741646.8333333333,1985
+206520,St Leonards Station,1490833.1666666665,1985
+206710,Chatswood Station,2708292.833333333,1985
+206910,Roseville Station,674927.5,1985
+207010,Lindfield Station,925378.5,1985
+207110,Killara Station,557933.0,1985
+207210,Gordon Station,1398147.3333333335,1985
+207310,Pymble Station,827554.1666666667,1985
+207410,Turramurra Station,1115560.3333333335,1985
+207420,Warrawee Station,309532.6666666666,1985
+207610,Wahroonga Station,651500.1666666667,1985
+207620,Normanhurst Station,214036.3333333333,1985
+207710,Waitara Station,541945.5,1985
+207720,Hornsby Station,1975506.5,1985
+207730,Asquith Station,185766.16666666666,1985
+207910,Mount Colah Station,138686.0,1985
+208010,Mount Kuring-Gai Station,80728.33333333334,1985
+208110,Berowra Station,303469.1666666666,1985
+211410,Denistone Station,107343.0,1985
+211420,West Ryde Station,1077229.1666666665,1985
+211430,Meadowbank Station,551455.3333333333,1985
+211610,Rydalmere Station,44626.66666666667,1985
+211710,Telopea Station,158596.3333333333,1985
+211720,Dundas Station,88992.5,1985
+211810,Carlingford Station,139122.6666666667,1985
+211910,Beecroft Station,694749.6666666667,1985
+211920,Cheltenham Station,169652.5,1985
+212010,Thornleigh Station,363555.6666666666,1985
+212020,Pennant Hills Station,736264.1666666667,1985
+212110,Epping Station,1588739.5,1985
+212210,Eastwood Station,1475596.1666666665,1985
+213010,Summer Hill Station,1025842.3333333334,1985
+213110,Ashfield Station,2155780.333333333,1985
+213210,Croydon Station,551870.6666666667,1985
+213410,Burwood Station,2331554.333333333,1985
+213510,Strathfield Station,3136153.833333333,1985
+213710,North Strathfield Station,245563.0,1985
+213810,Concord West Station,254749.5,1985
+213820,Rhodes Station,113700.0,1985
+214010,Homebush Station,486363.5,1985
+214020,Flemington Station,518939.5,1985
+214110,Lidcombe Station,1408245.1666666665,1985
+214120,Berala Station,595231.6666666667,1985
+214210,Camellia Station,10745.5,1985
+214230,Clyde Station,166342.6666666667,1985
+214240,Granville Station,1413862.0,1985
+214310,Regents Park Station,466843.5,1985
+214320,Birrong Station,213355.16666666666,1985
+214410,Auburn Station,1470336.0,1985
+214510,Westmead Station,646241.3333333333,1985
+214520,Wentworthville Station,719458.6666666667,1985
+214530,Pendle Hill Station,586730.6666666667,1985
+214610,Toongabbie Station,591634.0,1985
+214710,Seven Hills Station,1450941.1666666665,1985
+214810,Blacktown Station,2761509.0,1985
+214820,Marayong Station,286175.8333333334,1985
+215010,Harris Park Station,245631.5,1985
+215020,Parramatta Station,2967521.1666666665,1985
+216010,Merrylands Station,1294670.1666666665,1985
+216110,Guildford Station,731734.6666666667,1985
+216120,Yennora Station,141479.0,1985
+216210,Sefton Station,200514.66666666666,1985
+216220,Chester Hill Station,549183.6666666667,1985
+216310,Leightonfield Station,86149.66666666666,1985
+216320,Villawood Station,253901.3333333333,1985
+216330,Carramar Station,243829.5,1985
+216510,Fairfield Station,2166243.333333333,1985
+216610,Canley Vale Station,458359.3333333334,1985
+216620,Cabramatta Station,2320727.5,1985
+216710,Glenfield Station,316379.8333333334,1985
+217010,Warwick Farm Station,415509.1666666666,1985
+217020,Liverpool Station,2567816.1666666665,1985
+217030,Casula Station,,1985
+217310,Holsworthy Station,,1985
+219210,Belmore Station,980054.0,1985
+219310,Hurlstone Park Station,466809.3333333334,1985
+219320,Canterbury Station,598805.8333333333,1985
+219410,Campsie Station,1659063.8333333335,1985
+219510,Lakemba Station,1255094.0,1985
+219520,Wiley Park Station,654170.5,1985
+219610,Punchbowl Station,1012185.8333333333,1985
+219910,Yagoona Station,683274.8333333333,1985
+220010,Bankstown Station,1857780.1666666665,1985
+220310,Dulwich Hill Station,669965.0,1985
+220410,Marrickville Station,731254.3333333333,1985
+220520,Arncliffe Station,674229.6666666667,1985
+220530,Turrella Station,139323.6666666667,1985
+220710,Bardwell Park Station,312390.3333333334,1985
+220720,Bexley North Station,404945.6666666666,1985
+220810,Kingsgrove Station,672412.3333333333,1985
+220910,Beverly Hills Station,530265.0,1985
+220920,Narwee Station,541932.8333333333,1985
+221010,Riverwood Station,896098.3333333333,1985
+221110,Padstow Station,904644.0,1985
+221210,Revesby Station,820883.6666666667,1985
+221310,Panania Station,677609.0,1985
+221320,East Hills Station,271213.8333333334,1985
+221610,Banksia Station,313807.3333333334,1985
+221620,Rockdale Station,2345628.6666666665,1985
+221710,Kogarah Station,1915856.8333333335,1985
+221810,Carlton Station,591361.0,1985
+222010,Hurstville Station,2798565.5,1985
+222020,Allawah Station,444874.8333333334,1985
+222210,Penshurst Station,768364.1666666667,1985
+222310,Mortdale Station,1191775.5,1985
+222320,Oatley Station,534001.8333333333,1985
+222610,Como Station,387444.0,1985
+222620,Jannali Station,1016757.1666666667,1985
+222710,Gymea Station,755862.0,1985
+222810,Miranda Station,707356.1666666667,1985
+222910,Caringbah Station,865775.0,1985
+223010,Woolooware Station,306238.5,1985
+223020,Cronulla Station,807381.3333333333,1985
+223210,Sutherland Station,1363445.1666666665,1985
+223220,Loftus Station,246942.5,1985
+223230,Kirrawee Station,409546.8333333334,1985
+223310,Engadine Station,689192.5,1985
+223320,Heathcote Station,287902.6666666666,1985
+256010,Leumeah Station,443019.5,1985
+256020,Campbelltown Station,1562772.0,1985
+256030,Macarthur Station,,1985
+256410,Macquarie Fields Station,405504.3333333334,1985
+256510,Ingleburn Station,650251.6666666667,1985
+256610,Minto Station,524291.0,1985
+274710,Werrington Station,345205.6666666666,1985
+274720,Kingswood Station,776417.5,1985
+275010,Penrith Station,1601671.3333333335,1985
+275020,Emu Plains Station,529461.3333333333,1985
+275310,East Richmond Station,30562.0,1985
+275320,Richmond Station,144807.1666666667,1985
+275610,Mulgrave Station,25126.666666666664,1985
+275620,Windsor Station,189258.66666666666,1985
+275630,Clarendon Station,8901.5,1985
+276010,St Marys Station,1810831.5,1985
+276220,Schofields Station,134917.8333333333,1985
+276310,Quakers Hill Station,189858.8333333333,1985
+276510,Riverstone Station,365848.3333333334,1985
+276520,Vineyard Station,,1985
+276610,Rooty Hill Station,373513.3333333334,1985
+276710,Doonside Station,420023.5,1985
+277010,Mount Druitt Station,1985070.0,1985
+200020,Circular Quay Station,1430249.0,1986
+200030,Martin Place Station,2773252.5,1986
+200040,Museum Station,573293.5,1986
+200050,St James Station,484647.5,1986
+200060,Central Station,5758947.5,1986
+200070,Town Hall Station,4961176.5,1986
+200080,Wynyard Station,3639254.5,1986
+201110,Kings Cross Station,2984006.5,1986
+201510,Redfern Station,1716749.5,1986
+201520,Macdonaldtown Station,86971.5,1986
+202210,Bondi Junction Station,4338072.5,1986
+202710,Edgecliff Station,2060062.0,1986
+204210,Newtown Station,949539.5,1986
+204310,Erskineville Station,547711.5,1986
+204410,St Peters Station,570718.5,1986
+204420,Sydenham Station,1012832.0,1986
+204430,Tempe Station,530906.0,1986
+204810,Stanmore Station,809613.0,1986
+204910,Petersham Station,674597.0,1986
+204920,Lewisham Station,444895.5,1986
+206010,North Sydney Station,1879905.0,1986
+206020,Waverton Station,608001.5,1986
+206110,Milsons Point Station,1456425.5,1986
+206410,Artarmon Station,1533732.0,1986
+206510,Wollstonecraft Station,805642.5,1986
+206520,St Leonards Station,1618663.5,1986
+206710,Chatswood Station,2928402.5,1986
+206910,Roseville Station,714304.5,1986
+207010,Lindfield Station,1000489.5,1986
+207110,Killara Station,588637.0,1986
+207210,Gordon Station,1508494.0,1986
+207310,Pymble Station,879812.5,1986
+207410,Turramurra Station,1208247.0,1986
+207420,Warrawee Station,324280.0,1986
+207610,Wahroonga Station,684236.5,1986
+207620,Normanhurst Station,225406.99999999997,1986
+207710,Waitara Station,571606.5,1986
+207720,Hornsby Station,2187235.5,1986
+207730,Asquith Station,205514.49999999997,1986
+207910,Mount Colah Station,159624.0,1986
+208010,Mount Kuring-Gai Station,85617.0,1986
+208110,Berowra Station,354195.5,1986
+211410,Denistone Station,118835.0,1986
+211420,West Ryde Station,1121015.5,1986
+211430,Meadowbank Station,599336.0,1986
+211610,Rydalmere Station,44472.0,1986
+211710,Telopea Station,165709.8333333333,1986
+211720,Dundas Station,94075.5,1986
+211810,Carlingford Station,145426.0,1986
+211910,Beecroft Station,732425.0,1986
+211920,Cheltenham Station,176287.5,1986
+212010,Thornleigh Station,373597.0,1986
+212020,Pennant Hills Station,823882.5,1986
+212110,Epping Station,1677394.5,1986
+212210,Eastwood Station,1567002.5,1986
+213010,Summer Hill Station,1091769.0,1986
+213110,Ashfield Station,2392259.833333333,1986
+213210,Croydon Station,581678.0,1986
+213410,Burwood Station,2397601.0,1986
+213510,Strathfield Station,3371343.5,1986
+213710,North Strathfield Station,270695.0,1986
+213810,Concord West Station,273508.5,1986
+213820,Rhodes Station,119262.0,1986
+214010,Homebush Station,516250.5,1986
+214020,Flemington Station,556534.5,1986
+214110,Lidcombe Station,1515361.5,1986
+214120,Berala Station,622131.0,1986
+214210,Camellia Station,11530.5,1986
+214230,Clyde Station,176708.0,1986
+214240,Granville Station,1486816.0,1986
+214310,Regents Park Station,509946.5,1986
+214320,Birrong Station,211393.49999999997,1986
+214410,Auburn Station,1589126.0,1986
+214510,Westmead Station,725916.0,1986
+214520,Wentworthville Station,751568.0,1986
+214530,Pendle Hill Station,635024.0,1986
+214610,Toongabbie Station,616678.0,1986
+214710,Seven Hills Station,1537791.5,1986
+214810,Blacktown Station,2848371.5,1986
+214820,Marayong Station,301733.5,1986
+215010,Harris Park Station,284578.5,1986
+215020,Parramatta Station,3256503.5,1986
+216010,Merrylands Station,1371986.5,1986
+216110,Guildford Station,763592.0,1986
+216120,Yennora Station,142069.0,1986
+216210,Sefton Station,210209.99999999997,1986
+216220,Chester Hill Station,585807.0,1986
+216310,Leightonfield Station,94029.0,1986
+216320,Villawood Station,260963.99999999997,1986
+216330,Carramar Station,251212.5,1986
+216510,Fairfield Station,2288680.0,1986
+216610,Canley Vale Station,463756.0,1986
+216620,Cabramatta Station,2489030.5,1986
+216710,Glenfield Station,354275.5,1986
+217010,Warwick Farm Station,439637.5,1986
+217020,Liverpool Station,2756416.5,1986
+217030,Casula Station,,1986
+217310,Holsworthy Station,,1986
+219210,Belmore Station,1046696.0,1986
+219310,Hurlstone Park Station,504852.0,1986
+219320,Canterbury Station,638539.5,1986
+219410,Campsie Station,1820427.5,1986
+219510,Lakemba Station,1326592.0,1986
+219520,Wiley Park Station,668500.5,1986
+219610,Punchbowl Station,1069223.5,1986
+219910,Yagoona Station,710306.5,1986
+220010,Bankstown Station,1986146.5,1986
+220310,Dulwich Hill Station,733159.0,1986
+220410,Marrickville Station,818881.0,1986
+220520,Arncliffe Station,712827.0,1986
+220530,Turrella Station,146361.0,1986
+220710,Bardwell Park Station,336249.0,1986
+220720,Bexley North Station,418581.0,1986
+220810,Kingsgrove Station,704071.0,1986
+220910,Beverly Hills Station,550637.0,1986
+220920,Narwee Station,574330.5,1986
+221010,Riverwood Station,932831.0,1986
+221110,Padstow Station,963980.0,1986
+221210,Revesby Station,851955.0,1986
+221310,Panania Station,701149.0,1986
+221320,East Hills Station,263413.5,1986
+221610,Banksia Station,327512.0,1986
+221620,Rockdale Station,2508154.0,1986
+221710,Kogarah Station,2037968.5,1986
+221810,Carlton Station,620069.0,1986
+222010,Hurstville Station,3001806.5,1986
+222020,Allawah Station,459602.5,1986
+222210,Penshurst Station,824396.5,1986
+222310,Mortdale Station,1254846.5,1986
+222320,Oatley Station,553359.5,1986
+222610,Como Station,397872.0,1986
+222620,Jannali Station,1054681.5,1986
+222710,Gymea Station,800650.0,1986
+222810,Miranda Station,772748.5,1986
+222910,Caringbah Station,923243.0,1986
+223010,Woolooware Station,330863.5,1986
+223020,Cronulla Station,886420.0,1986
+223210,Sutherland Station,1486503.5,1986
+223220,Loftus Station,266633.5,1986
+223230,Kirrawee Station,436100.5,1986
+223310,Engadine Station,759617.5,1986
+223320,Heathcote Station,298016.0,1986
+256010,Leumeah Station,494396.5,1986
+256020,Campbelltown Station,1699068.0,1986
+256030,Macarthur Station,,1986
+256410,Macquarie Fields Station,442105.0,1986
+256510,Ingleburn Station,719319.0,1986
+256610,Minto Station,590119.0,1986
+274710,Werrington Station,378461.0,1986
+274720,Kingswood Station,825454.5,1986
+275010,Penrith Station,1734284.0,1986
+275020,Emu Plains Station,561890.0,1986
+275310,East Richmond Station,33084.0,1986
+275320,Richmond Station,183063.5,1986
+275610,Mulgrave Station,210682.16666666666,1986
+275620,Windsor Station,211317.99999999997,1986
+275630,Clarendon Station,8418.5,1986
+276010,St Marys Station,1953274.5,1986
+276220,Schofields Station,140593.5,1986
+276310,Quakers Hill Station,204100.49999999997,1986
+276510,Riverstone Station,390524.3333333334,1986
+276520,Vineyard Station,,1986
+276610,Rooty Hill Station,413808.0,1986
+276710,Doonside Station,447874.5,1986
+277010,Mount Druitt Station,2176298.0,1986
+200020,Circular Quay Station,1537263.6666666665,1987
+200030,Martin Place Station,2871180.1666666665,1987
+200040,Museum Station,623250.5,1987
+200050,St James Station,495490.5,1987
+200060,Central Station,5845435.166666666,1987
+200070,Town Hall Station,5668752.833333334,1987
+200080,Wynyard Station,3770682.166666667,1987
+201110,Kings Cross Station,3331956.833333333,1987
+201510,Redfern Station,1859607.8333333335,1987
+201520,Macdonaldtown Station,97137.83333333334,1987
+202210,Bondi Junction Station,4774722.166666666,1987
+202710,Edgecliff Station,2255212.6666666665,1987
+204210,Newtown Station,1040563.8333333333,1987
+204310,Erskineville Station,595271.8333333333,1987
+204410,St Peters Station,628438.1666666667,1987
+204420,Sydenham Station,1122892.0,1987
+204430,Tempe Station,554281.3333333333,1987
+204810,Stanmore Station,872337.0,1987
+204910,Petersham Station,717263.0,1987
+204920,Lewisham Station,468873.1666666666,1987
+206010,North Sydney Station,2049892.3333333335,1987
+206020,Waverton Station,655013.8333333333,1987
+206110,Milsons Point Station,1568039.8333333335,1987
+206410,Artarmon Station,1703351.3333333335,1987
+206510,Wollstonecraft Station,869638.1666666667,1987
+206520,St Leonards Station,1746493.8333333335,1987
+206710,Chatswood Station,3148512.1666666665,1987
+206910,Roseville Station,753681.5,1987
+207010,Lindfield Station,1075600.5,1987
+207110,Killara Station,619341.0,1987
+207210,Gordon Station,1618840.6666666665,1987
+207310,Pymble Station,932070.8333333333,1987
+207410,Turramurra Station,1300933.6666666665,1987
+207420,Warrawee Station,339027.3333333334,1987
+207610,Wahroonga Station,716972.8333333333,1987
+207620,Normanhurst Station,236777.66666666666,1987
+207710,Waitara Station,601267.5,1987
+207720,Hornsby Station,2398964.5,1987
+207730,Asquith Station,225262.8333333333,1987
+207910,Mount Colah Station,180562.0,1987
+208010,Mount Kuring-Gai Station,90505.66666666666,1987
+208110,Berowra Station,404921.8333333334,1987
+211410,Denistone Station,130327.0,1987
+211420,West Ryde Station,1164801.8333333335,1987
+211430,Meadowbank Station,647216.6666666667,1987
+211610,Rydalmere Station,44317.33333333333,1987
+211710,Telopea Station,174098.5,1987
+211720,Dundas Station,99158.5,1987
+211810,Carlingford Station,151729.3333333333,1987
+211910,Beecroft Station,770100.3333333333,1987
+211920,Cheltenham Station,182922.5,1987
+212010,Thornleigh Station,383638.3333333334,1987
+212020,Pennant Hills Station,911500.8333333333,1987
+212110,Epping Station,1766049.5,1987
+212210,Eastwood Station,1658408.8333333335,1987
+213010,Summer Hill Station,1157695.6666666665,1987
+213110,Ashfield Station,2705496.5,1987
+213210,Croydon Station,611485.3333333333,1987
+213410,Burwood Station,2463647.6666666665,1987
+213510,Strathfield Station,3606533.1666666665,1987
+213710,North Strathfield Station,295827.0,1987
+213810,Concord West Station,292267.5,1987
+213820,Rhodes Station,124824.0,1987
+214010,Homebush Station,546137.5,1987
+214020,Flemington Station,594129.5,1987
+214110,Lidcombe Station,1622477.8333333335,1987
+214120,Berala Station,649030.3333333333,1987
+214210,Camellia Station,12315.5,1987
+214230,Clyde Station,187073.3333333333,1987
+214240,Granville Station,1559770.0,1987
+214310,Regents Park Station,553049.5,1987
+214320,Birrong Station,209431.8333333333,1987
+214410,Auburn Station,1707916.0,1987
+214510,Westmead Station,805590.6666666667,1987
+214520,Wentworthville Station,783677.3333333333,1987
+214530,Pendle Hill Station,683317.3333333333,1987
+214610,Toongabbie Station,641722.0,1987
+214710,Seven Hills Station,1624641.8333333335,1987
+214810,Blacktown Station,3063287.5,1987
+214820,Marayong Station,317291.1666666666,1987
+215010,Harris Park Station,323525.5,1987
+215020,Parramatta Station,3545485.833333333,1987
+216010,Merrylands Station,1449302.8333333335,1987
+216110,Guildford Station,795449.3333333333,1987
+216120,Yennora Station,142659.0,1987
+216210,Sefton Station,219905.3333333333,1987
+216220,Chester Hill Station,622430.3333333333,1987
+216310,Leightonfield Station,101908.33333333334,1987
+216320,Villawood Station,268026.6666666666,1987
+216330,Carramar Station,258595.5,1987
+216510,Fairfield Station,2411116.6666666665,1987
+216610,Canley Vale Station,469152.6666666666,1987
+216620,Cabramatta Station,2657333.5,1987
+216710,Glenfield Station,392171.1666666666,1987
+217010,Warwick Farm Station,463765.8333333334,1987
+217020,Liverpool Station,2945016.833333333,1987
+217030,Casula Station,,1987
+217310,Holsworthy Station,,1987
+219210,Belmore Station,1113338.0,1987
+219310,Hurlstone Park Station,542894.6666666666,1987
+219320,Canterbury Station,678273.1666666667,1987
+219410,Campsie Station,1981791.1666666665,1987
+219510,Lakemba Station,1398090.0,1987
+219520,Wiley Park Station,708673.5,1987
+219610,Punchbowl Station,1126261.1666666665,1987
+219910,Yagoona Station,737338.1666666667,1987
+220010,Bankstown Station,2114512.8333333335,1987
+220310,Dulwich Hill Station,796353.0,1987
+220410,Marrickville Station,906507.6666666667,1987
+220520,Arncliffe Station,751424.3333333333,1987
+220530,Turrella Station,153398.3333333333,1987
+220710,Bardwell Park Station,360107.6666666666,1987
+220720,Bexley North Station,432216.3333333334,1987
+220810,Kingsgrove Station,735729.6666666667,1987
+220910,Beverly Hills Station,571009.0,1987
+220920,Narwee Station,606728.1666666667,1987
+221010,Riverwood Station,969563.6666666667,1987
+221110,Padstow Station,1023316.0,1987
+221210,Revesby Station,883026.3333333333,1987
+221310,Panania Station,724689.0,1987
+221320,East Hills Station,255613.16666666666,1987
+221610,Banksia Station,341216.6666666666,1987
+221620,Rockdale Station,2670679.333333333,1987
+221710,Kogarah Station,2160080.1666666665,1987
+221810,Carlton Station,648777.0,1987
+222010,Hurstville Station,3205047.5,1987
+222020,Allawah Station,474330.1666666666,1987
+222210,Penshurst Station,880428.8333333333,1987
+222310,Mortdale Station,1317917.5,1987
+222320,Oatley Station,572717.1666666667,1987
+222610,Como Station,408300.0,1987
+222620,Jannali Station,1092605.8333333335,1987
+222710,Gymea Station,845438.0,1987
+222810,Miranda Station,838140.8333333333,1987
+222910,Caringbah Station,980711.0,1987
+223010,Woolooware Station,355488.5,1987
+223020,Cronulla Station,965458.6666666667,1987
+223210,Sutherland Station,1609561.8333333335,1987
+223220,Loftus Station,286324.5,1987
+223230,Kirrawee Station,462654.1666666666,1987
+223310,Engadine Station,830042.5,1987
+223320,Heathcote Station,308129.3333333334,1987
+256010,Leumeah Station,545773.5,1987
+256020,Campbelltown Station,1835364.0,1987
+256030,Macarthur Station,,1987
+256410,Macquarie Fields Station,478705.6666666666,1987
+256510,Ingleburn Station,788386.3333333333,1987
+256610,Minto Station,655947.0,1987
+274710,Werrington Station,411716.3333333334,1987
+274720,Kingswood Station,874491.5,1987
+275010,Penrith Station,1866896.6666666665,1987
+275020,Emu Plains Station,594318.6666666667,1987
+275310,East Richmond Station,35606.0,1987
+275320,Richmond Station,221319.8333333333,1987
+275610,Mulgrave Station,213721.5,1987
+275620,Windsor Station,233377.3333333333,1987
+275630,Clarendon Station,7935.5,1987
+276010,St Marys Station,2095717.5,1987
+276220,Schofields Station,146269.1666666667,1987
+276310,Quakers Hill Station,218342.16666666666,1987
+276510,Riverstone Station,431489.0,1987
+276520,Vineyard Station,,1987
+276610,Rooty Hill Station,454102.6666666666,1987
+276710,Doonside Station,475725.5,1987
+277010,Mount Druitt Station,2367526.0,1987
+200020,Circular Quay Station,1698743.0,1988
+200030,Martin Place Station,2705874.5,1988
+200040,Museum Station,650006.5,1988
+200050,St James Station,479473.0,1988
+200060,Central Station,5858322.0,1988
+200070,Town Hall Station,5925728.0,1988
+200080,Wynyard Station,3789204.0,1988
+201110,Kings Cross Station,3479701.0,1988
+201510,Redfern Station,1932560.0,1988
+201520,Macdonaldtown Station,108125.0,1988
+202210,Bondi Junction Station,5034421.5,1988
+202710,Edgecliff Station,2318189.5,1988
+204210,Newtown Station,1077973.5,1988
+204310,Erskineville Station,582591.5,1988
+204410,St Peters Station,637268.5,1988
+204420,Sydenham Station,1223570.5,1988
+204430,Tempe Station,551401.5,1988
+204810,Stanmore Station,899844.5,1988
+204910,Petersham Station,734625.0,1988
+204920,Lewisham Station,474638.5,1988
+206010,North Sydney Station,2135692.0,1988
+206020,Waverton Station,665775.5,1988
+206110,Milsons Point Station,1546126.5,1988
+206410,Artarmon Station,1761498.5,1988
+206510,Wollstonecraft Station,894890.0,1988
+206520,St Leonards Station,1786490.5,1988
+206710,Chatswood Station,3190789.5,1988
+206910,Roseville Station,749907.0,1988
+207010,Lindfield Station,1063768.5,1988
+207110,Killara Station,621659.5,1988
+207210,Gordon Station,1631391.5,1988
+207310,Pymble Station,902763.0,1988
+207410,Turramurra Station,1296988.5,1988
+207420,Warrawee Station,333585.5,1988
+207610,Wahroonga Station,714098.0,1988
+207620,Normanhurst Station,230090.5,1988
+207710,Waitara Station,598230.5,1988
+207720,Hornsby Station,2489131.0,1988
+207730,Asquith Station,220100.5,1988
+207910,Mount Colah Station,188197.0,1988
+208010,Mount Kuring-Gai Station,89137.5,1988
+208110,Berowra Station,440347.5,1988
+211410,Denistone Station,130995.5,1988
+211420,West Ryde Station,1166567.5,1988
+211430,Meadowbank Station,645315.0,1988
+211610,Rydalmere Station,44936.0,1988
+211710,Telopea Station,171382.0,1988
+211720,Dundas Station,98544.5,1988
+211810,Carlingford Station,151710.5,1988
+211910,Beecroft Station,771815.5,1988
+211920,Cheltenham Station,184173.0,1988
+212010,Thornleigh Station,377230.0,1988
+212020,Pennant Hills Station,965969.0,1988
+212110,Epping Station,1776941.0,1988
+212210,Eastwood Station,1672876.0,1988
+213010,Summer Hill Station,1161099.5,1988
+213110,Ashfield Station,3037178.5,1988
+213210,Croydon Station,608034.5,1988
+213410,Burwood Station,2458594.5,1988
+213510,Strathfield Station,3600747.0,1988
+213710,North Strathfield Station,305718.0,1988
+213810,Concord West Station,298974.0,1988
+213820,Rhodes Station,126306.0,1988
+214010,Homebush Station,542047.0,1988
+214020,Flemington Station,608029.5,1988
+214110,Lidcombe Station,1664464.5,1988
+214120,Berala Station,644684.5,1988
+214210,Camellia Station,12642.5,1988
+214230,Clyde Station,179819.5,1988
+214240,Granville Station,1591214.5,1988
+214310,Regents Park Station,559760.5,1988
+214320,Birrong Station,192566.5,1988
+214410,Auburn Station,1762254.5,1988
+214510,Westmead Station,835558.5,1988
+214520,Wentworthville Station,786483.5,1988
+214530,Pendle Hill Station,693682.5,1988
+214610,Toongabbie Station,645678.5,1988
+214710,Seven Hills Station,1643621.0,1988
+214810,Blacktown Station,3248766.5,1988
+214820,Marayong Station,321738.0,1988
+215010,Harris Park Station,351203.5,1988
+215020,Parramatta Station,3688734.5,1988
+216010,Merrylands Station,1466123.0,1988
+216110,Guildford Station,802605.0,1988
+216120,Yennora Station,138947.5,1988
+216210,Sefton Station,219574.0,1988
+216220,Chester Hill Station,628046.5,1988
+216310,Leightonfield Station,93707.5,1988
+216320,Villawood Station,260568.5,1988
+216330,Carramar Station,261742.5,1988
+216510,Fairfield Station,2469319.5,1988
+216610,Canley Vale Station,465200.5,1988
+216620,Cabramatta Station,2748434.0,1988
+216710,Glenfield Station,439969.0,1988
+217010,Warwick Farm Station,473259.5,1988
+217020,Liverpool Station,2973888.0,1988
+217030,Casula Station,512332.5,1988
+217310,Holsworthy Station,,1988
+219210,Belmore Station,1131871.5,1988
+219310,Hurlstone Park Station,548836.5,1988
+219320,Canterbury Station,703222.0,1988
+219410,Campsie Station,2059590.5,1988
+219510,Lakemba Station,1441988.5,1988
+219520,Wiley Park Station,749924.5,1988
+219610,Punchbowl Station,1119092.0,1988
+219910,Yagoona Station,725101.5,1988
+220010,Bankstown Station,2110967.5,1988
+220310,Dulwich Hill Station,832984.0,1988
+220410,Marrickville Station,960874.5,1988
+220520,Arncliffe Station,746624.5,1988
+220530,Turrella Station,154292.5,1988
+220710,Bardwell Park Station,369201.5,1988
+220720,Bexley North Station,421440.5,1988
+220810,Kingsgrove Station,745009.0,1988
+220910,Beverly Hills Station,575610.0,1988
+220920,Narwee Station,601710.5,1988
+221010,Riverwood Station,1013979.5,1988
+221110,Padstow Station,1037239.5,1988
+221210,Revesby Station,880903.0,1988
+221310,Panania Station,688252.5,1988
+221320,East Hills Station,278457.0,1988
+221610,Banksia Station,336707.5,1988
+221620,Rockdale Station,2701791.0,1988
+221710,Kogarah Station,2172472.0,1988
+221810,Carlton Station,650961.0,1988
+222010,Hurstville Station,3275535.5,1988
+222020,Allawah Station,481123.5,1988
+222210,Penshurst Station,893456.5,1988
+222310,Mortdale Station,1309057.0,1988
+222320,Oatley Station,567106.5,1988
+222610,Como Station,389154.0,1988
+222620,Jannali Station,1043347.0,1988
+222710,Gymea Station,840851.0,1988
+222810,Miranda Station,840113.5,1988
+222910,Caringbah Station,985929.5,1988
+223010,Woolooware Station,353136.0,1988
+223020,Cronulla Station,982793.0,1988
+223210,Sutherland Station,1667262.5,1988
+223220,Loftus Station,291539.0,1988
+223230,Kirrawee Station,464500.0,1988
+223310,Engadine Station,833534.5,1988
+223320,Heathcote Station,304195.0,1988
+256010,Leumeah Station,618939.5,1988
+256020,Campbelltown Station,1988956.5,1988
+256030,Macarthur Station,74683.0,1988
+256410,Macquarie Fields Station,512332.5,1988
+256510,Ingleburn Station,868848.5,1988
+256610,Minto Station,718985.5,1988
+274710,Werrington Station,421015.5,1988
+274720,Kingswood Station,866099.0,1988
+275010,Penrith Station,1948207.0,1988
+275020,Emu Plains Station,609932.5,1988
+275310,East Richmond Station,36904.0,1988
+275320,Richmond Station,241118.0,1988
+275610,Mulgrave Station,30959.5,1988
+275620,Windsor Station,244759.0,1988
+275630,Clarendon Station,8990.0,1988
+276010,St Marys Station,2153424.0,1988
+276220,Schofields Station,144767.5,1988
+276310,Quakers Hill Station,248736.5,1988
+276510,Riverstone Station,479766.5,1988
+276520,Vineyard Station,575610.0,1988
+276610,Rooty Hill Station,469981.5,1988
+276710,Doonside Station,480024.0,1988
+277010,Mount Druitt Station,2495231.0,1988
+200020,Circular Quay Station,1790815.0,1989
+200030,Martin Place Station,2324524.5,1989
+200040,Museum Station,646534.0,1989
+200050,St James Station,432192.0,1989
+200060,Central Station,6040849.5,1989
+200070,Town Hall Station,5865472.0,1989
+200080,Wynyard Station,4220042.5,1989
+201110,Kings Cross Station,3462500.0,1989
+201510,Redfern Station,1999785.5,1989
+201520,Macdonaldtown Station,121012.0,1989
+202210,Bondi Junction Station,4844498.5,1989
+202710,Edgecliff Station,2218469.5,1989
+204210,Newtown Station,1103986.5,1989
+204310,Erskineville Station,524113.5,1989
+204410,St Peters Station,569077.5,1989
+204420,Sydenham Station,1340018.5,1989
+204430,Tempe Station,513747.5,1989
+204810,Stanmore Station,873518.0,1989
+204910,Petersham Station,773952.0,1989
+204920,Lewisham Station,391738.0,1989
+206010,North Sydney Station,2190277.5,1989
+206020,Waverton Station,652787.5,1989
+206110,Milsons Point Station,1459009.5,1989
+206410,Artarmon Station,1725865.5,1989
+206510,Wollstonecraft Station,869620.5,1989
+206520,St Leonards Station,1751687.0,1989
+206710,Chatswood Station,3179255.0,1989
+206910,Roseville Station,741838.0,1989
+207010,Lindfield Station,1016202.0,1989
+207110,Killara Station,622068.0,1989
+207210,Gordon Station,1598984.0,1989
+207310,Pymble Station,860542.5,1989
+207410,Turramurra Station,1257420.0,1989
+207420,Warrawee Station,318681.5,1989
+207610,Wahroonga Station,695800.0,1989
+207620,Normanhurst Station,212926.0,1989
+207710,Waitara Station,573433.5,1989
+207720,Hornsby Station,2532447.0,1989
+207730,Asquith Station,205210.5,1989
+207910,Mount Colah Station,176547.5,1989
+208010,Mount Kuring-Gai Station,77538.0,1989
+208110,Berowra Station,408526.0,1989
+211410,Denistone Station,110971.0,1989
+211420,West Ryde Station,1134958.5,1989
+211430,Meadowbank Station,611679.0,1989
+211610,Rydalmere Station,50404.0,1989
+211710,Telopea Station,151751.5,1989
+211720,Dundas Station,90675.0,1989
+211810,Carlingford Station,136887.5,1989
+211910,Beecroft Station,757093.5,1989
+211920,Cheltenham Station,183765.0,1989
+212010,Thornleigh Station,361552.5,1989
+212020,Pennant Hills Station,968864.5,1989
+212110,Epping Station,1743605.5,1989
+212210,Eastwood Station,1647598.5,1989
+213010,Summer Hill Station,1161566.0,1989
+213110,Ashfield Station,3192366.0,1989
+213210,Croydon Station,594409.5,1989
+213410,Burwood Station,2460923.0,1989
+213510,Strathfield Station,3537876.5,1989
+213710,North Strathfield Station,297287.0,1989
+213810,Concord West Station,286657.0,1989
+213820,Rhodes Station,120939.0,1989
+214010,Homebush Station,523660.0,1989
+214020,Flemington Station,607853.0,1989
+214110,Lidcombe Station,1704327.0,1989
+214120,Berala Station,634639.5,1989
+214210,Camellia Station,11963.0,1989
+214230,Clyde Station,167059.0,1989
+214240,Granville Station,1612343.0,1989
+214310,Regents Park Station,542108.5,1989
+214320,Birrong Station,172942.0,1989
+214410,Auburn Station,1807739.5,1989
+214510,Westmead Station,843176.5,1989
+214520,Wentworthville Station,774110.5,1989
+214530,Pendle Hill Station,693696.5,1989
+214610,Toongabbie Station,621732.5,1989
+214710,Seven Hills Station,1572071.0,1989
+214810,Blacktown Station,3250551.0,1989
+214820,Marayong Station,306374.5,1989
+215010,Harris Park Station,362260.5,1989
+215020,Parramatta Station,3685391.5,1989
+216010,Merrylands Station,1411472.5,1989
+216110,Guildford Station,785382.5,1989
+216120,Yennora Station,136581.0,1989
+216210,Sefton Station,213298.5,1989
+216220,Chester Hill Station,612983.5,1989
+216310,Leightonfield Station,83053.5,1989
+216320,Villawood Station,253706.0,1989
+216330,Carramar Station,254547.0,1989
+216510,Fairfield Station,2472526.0,1989
+216610,Canley Vale Station,452039.0,1989
+216620,Cabramatta Station,2828537.0,1989
+216710,Glenfield Station,483614.0,1989
+217010,Warwick Farm Station,453925.0,1989
+217020,Liverpool Station,2863490.5,1989
+217030,Casula Station,543288.5,1989
+217310,Holsworthy Station,194246.5,1989
+219210,Belmore Station,1139474.5,1989
+219310,Hurlstone Park Station,536004.0,1989
+219320,Canterbury Station,719656.0,1989
+219410,Campsie Station,2174816.0,1989
+219510,Lakemba Station,1489216.0,1989
+219520,Wiley Park Station,756477.0,1989
+219610,Punchbowl Station,1107882.5,1989
+219910,Yagoona Station,685982.5,1989
+220010,Bankstown Station,2085956.5,1989
+220310,Dulwich Hill Station,849614.0,1989
+220410,Marrickville Station,1014953.0,1989
+220520,Arncliffe Station,713604.5,1989
+220530,Turrella Station,149584.0,1989
+220710,Bardwell Park Station,354526.0,1989
+220720,Bexley North Station,391027.5,1989
+220810,Kingsgrove Station,746953.0,1989
+220910,Beverly Hills Station,570760.0,1989
+220920,Narwee Station,569277.0,1989
+221010,Riverwood Station,1059271.0,1989
+221110,Padstow Station,1039238.0,1989
+221210,Revesby Station,856577.0,1989
+221310,Panania Station,610367.0,1989
+221320,East Hills Station,329802.0,1989
+221610,Banksia Station,327715.0,1989
+221620,Rockdale Station,2701400.0,1989
+221710,Kogarah Station,2145548.0,1989
+221810,Carlton Station,632225.0,1989
+222010,Hurstville Station,3285243.5,1989
+222020,Allawah Station,488774.5,1989
+222210,Penshurst Station,880512.5,1989
+222310,Mortdale Station,1269957.5,1989
+222320,Oatley Station,533473.5,1989
+222610,Como Station,341765.0,1989
+222620,Jannali Station,921773.5,1989
+222710,Gymea Station,773730.0,1989
+222810,Miranda Station,811505.5,1989
+222910,Caringbah Station,931589.5,1989
+223010,Woolooware Station,318381.0,1989
+223020,Cronulla Station,956440.5,1989
+223210,Sutherland Station,1627949.5,1989
+223220,Loftus Station,285460.0,1989
+223230,Kirrawee Station,430058.0,1989
+223310,Engadine Station,778320.5,1989
+223320,Heathcote Station,285709.5,1989
+256010,Leumeah Station,712689.5,1989
+256020,Campbelltown Station,2125393.0,1989
+256030,Macarthur Station,106638.0,1989
+256410,Macquarie Fields Station,543288.5,1989
+256510,Ingleburn Station,956974.5,1989
+256610,Minto Station,845894.5,1989
+274710,Werrington Station,437127.0,1989
+274720,Kingswood Station,808761.5,1989
+275010,Penrith Station,1953907.5,1989
+275020,Emu Plains Station,590510.5,1989
+275310,East Richmond Station,33954.5,1989
+275320,Richmond Station,246962.5,1989
+275610,Mulgrave Station,30309.5,1989
+275620,Windsor Station,238771.5,1989
+275630,Clarendon Station,15672.5,1989
+276010,St Marys Station,2157737.5,1989
+276220,Schofields Station,145186.0,1989
+276310,Quakers Hill Station,284901.5,1989
+276510,Riverstone Station,479999.5,1989
+276520,Vineyard Station,570760.0,1989
+276610,Rooty Hill Station,472376.5,1989
+276710,Doonside Station,474604.5,1989
+277010,Mount Druitt Station,2592910.5,1989
+200020,Circular Quay Station,1787382.0,1990
+200030,Martin Place Station,2035037.0,1990
+200040,Museum Station,645309.0,1990
+200050,St James Station,408807.5,1990
+200060,Central Station,6440880.0,1990
+200070,Town Hall Station,5794422.0,1990
+200080,Wynyard Station,4675509.5,1990
+201110,Kings Cross Station,3434875.0,1990
+201510,Redfern Station,2064190.5,1990
+201520,Macdonaldtown Station,120570.0,1990
+202210,Bondi Junction Station,4504320.0,1990
+202710,Edgecliff Station,2140192.0,1990
+204210,Newtown Station,1146675.0,1990
+204310,Erskineville Station,486392.0,1990
+204410,St Peters Station,522524.5,1990
+204420,Sydenham Station,1394258.0,1990
+204430,Tempe Station,488532.5,1990
+204810,Stanmore Station,841490.0,1990
+204910,Petersham Station,782630.0,1990
+204920,Lewisham Station,382603.5,1990
+206010,North Sydney Station,2217169.5,1990
+206020,Waverton Station,652739.5,1990
+206110,Milsons Point Station,1505721.5,1990
+206410,Artarmon Station,1730154.5,1990
+206510,Wollstonecraft Station,1325171.5,1990
+206520,St Leonards Station,1770024.0,1990
+206710,Chatswood Station,3314348.5,1990
+206910,Roseville Station,744140.5,1990
+207010,Lindfield Station,1011710.5,1990
+207110,Killara Station,631214.5,1990
+207210,Gordon Station,1620595.0,1990
+207310,Pymble Station,881816.5,1990
+207410,Turramurra Station,1268511.5,1990
+207420,Warrawee Station,315149.0,1990
+207610,Wahroonga Station,718882.0,1990
+207620,Normanhurst Station,209966.0,1990
+207710,Waitara Station,583957.0,1990
+207720,Hornsby Station,2634264.5,1990
+207730,Asquith Station,211668.5,1990
+207910,Mount Colah Station,164091.0,1990
+208010,Mount Kuring-Gai Station,65950.5,1990
+208110,Berowra Station,363897.0,1990
+211410,Denistone Station,96322.0,1990
+211420,West Ryde Station,1145596.5,1990
+211430,Meadowbank Station,601453.5,1990
+211610,Rydalmere Station,51739.0,1990
+211710,Telopea Station,140115.5,1990
+211720,Dundas Station,82197.5,1990
+211810,Carlingford Station,129546.5,1990
+211910,Beecroft Station,787051.0,1990
+211920,Cheltenham Station,184462.0,1990
+212010,Thornleigh Station,368933.0,1990
+212020,Pennant Hills Station,966530.0,1990
+212110,Epping Station,1781849.5,1990
+212210,Eastwood Station,1675627.5,1990
+213010,Summer Hill Station,1188064.0,1990
+213110,Ashfield Station,3316294.0,1990
+213210,Croydon Station,596967.0,1990
+213410,Burwood Station,2511077.0,1990
+213510,Strathfield Station,3650241.5,1990
+213710,North Strathfield Station,293576.5,1990
+213810,Concord West Station,274229.0,1990
+213820,Rhodes Station,115889.5,1990
+214010,Homebush Station,501610.0,1990
+214020,Flemington Station,609307.0,1990
+214110,Lidcombe Station,1811091.5,1990
+214120,Berala Station,663650.5,1990
+214210,Camellia Station,9863.5,1990
+214230,Clyde Station,167907.5,1990
+214240,Granville Station,1678485.0,1990
+214310,Regents Park Station,547364.5,1990
+214320,Birrong Station,169747.5,1990
+214410,Auburn Station,1936223.5,1990
+214510,Westmead Station,919617.0,1990
+214520,Wentworthville Station,804495.5,1990
+214530,Pendle Hill Station,693828.0,1990
+214610,Toongabbie Station,605570.5,1990
+214710,Seven Hills Station,1548005.0,1990
+214810,Blacktown Station,3376355.0,1990
+214820,Marayong Station,318046.5,1990
+215010,Harris Park Station,371240.0,1990
+215020,Parramatta Station,3803383.0,1990
+216010,Merrylands Station,1391187.5,1990
+216110,Guildford Station,780255.0,1990
+216120,Yennora Station,135071.0,1990
+216210,Sefton Station,218711.0,1990
+216220,Chester Hill Station,620285.0,1990
+216310,Leightonfield Station,75142.5,1990
+216320,Villawood Station,267216.0,1990
+216330,Carramar Station,250582.5,1990
+216510,Fairfield Station,2487139.5,1990
+216610,Canley Vale Station,452763.5,1990
+216620,Cabramatta Station,2994313.5,1990
+216710,Glenfield Station,518980.0,1990
+217010,Warwick Farm Station,439450.5,1990
+217020,Liverpool Station,2805025.0,1990
+217030,Casula Station,571876.0,1990
+217310,Holsworthy Station,245391.5,1990
+219210,Belmore Station,1136541.5,1990
+219310,Hurlstone Park Station,543394.5,1990
+219320,Canterbury Station,723727.5,1990
+219410,Campsie Station,2270805.0,1990
+219510,Lakemba Station,1519898.5,1990
+219520,Wiley Park Station,769759.0,1990
+219610,Punchbowl Station,1130095.0,1990
+219910,Yagoona Station,676043.0,1990
+220010,Bankstown Station,2129894.5,1990
+220310,Dulwich Hill Station,832937.5,1990
+220410,Marrickville Station,1036645.0,1990
+220520,Arncliffe Station,675879.0,1990
+220530,Turrella Station,143910.5,1990
+220710,Bardwell Park Station,354070.0,1990
+220720,Bexley North Station,377874.5,1990
+220810,Kingsgrove Station,739841.0,1990
+220910,Beverly Hills Station,562199.0,1990
+220920,Narwee Station,553764.0,1990
+221010,Riverwood Station,1090410.5,1990
+221110,Padstow Station,1081230.0,1990
+221210,Revesby Station,852793.0,1990
+221310,Panania Station,555211.5,1990
+221320,East Hills Station,369681.0,1990
+221610,Banksia Station,323673.5,1990
+221620,Rockdale Station,2766216.0,1990
+221710,Kogarah Station,2175127.5,1990
+221810,Carlton Station,595393.0,1990
+222010,Hurstville Station,3312625.0,1990
+222020,Allawah Station,496920.5,1990
+222210,Penshurst Station,882360.0,1990
+222310,Mortdale Station,1257489.5,1990
+222320,Oatley Station,523158.5,1990
+222610,Como Station,331096.5,1990
+222620,Jannali Station,891320.0,1990
+222710,Gymea Station,743030.0,1990
+222810,Miranda Station,776689.5,1990
+222910,Caringbah Station,926807.5,1990
+223010,Woolooware Station,298755.5,1990
+223020,Cronulla Station,984852.0,1990
+223210,Sutherland Station,1675864.5,1990
+223220,Loftus Station,282975.0,1990
+223230,Kirrawee Station,412987.0,1990
+223310,Engadine Station,768486.0,1990
+223320,Heathcote Station,284652.5,1990
+256010,Leumeah Station,814366.5,1990
+256020,Campbelltown Station,2208588.5,1990
+256030,Macarthur Station,137338.0,1990
+256410,Macquarie Fields Station,571876.0,1990
+256510,Ingleburn Station,1036858.5,1990
+256610,Minto Station,1047357.5,1990
+274710,Werrington Station,459772.0,1990
+274720,Kingswood Station,798199.5,1990
+275010,Penrith Station,1908854.0,1990
+275020,Emu Plains Station,574370.5,1990
+275310,East Richmond Station,28450.5,1990
+275320,Richmond Station,244572.5,1990
+275610,Mulgrave Station,28282.5,1990
+275620,Windsor Station,243306.0,1990
+275630,Clarendon Station,14209.5,1990
+276010,St Marys Station,2204501.0,1990
+276220,Schofields Station,150234.5,1990
+276310,Quakers Hill Station,328716.0,1990
+276510,Riverstone Station,476919.5,1990
+276520,Vineyard Station,562199.0,1990
+276610,Rooty Hill Station,503183.0,1990
+276710,Doonside Station,493528.0,1990
+277010,Mount Druitt Station,2718782.0,1990
