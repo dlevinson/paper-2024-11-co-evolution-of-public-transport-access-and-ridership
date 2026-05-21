@@ -5,7 +5,7 @@ Generated: 2026-05-22 07:37:26 AEST
 ## Audit State
 
 - Row ID: `paper-2024-11`
-- Pipeline: `READY-TO-UPLOAD/PUBLIC`
+- Pipeline: `UPLOADED`
 - Upload action: `derived_only_candidate`
 - Packaging status: `ready_to_package_review`
 - Rights status: `likely_clear_with_provenance`
