@@ -1,6 +1,6 @@
 # License Status: Co-Evolution Of Public Transport Access And Ridership
 
-Generated: 2026-05-22 06:51:10 AEST
+Generated: 2026-05-22 07:37:26 AEST
 
 Recorded license/access note from the verified audit row: USyd GTFS archive terms apply to public GTFS; non-GTFS derived/source inputs need provenance/licence notes before public upload.
 
