@@ -1,5 +1,9 @@
 # Co-Evolution Of Public Transport Access And Ridership
 
+## Contribution
+
+This paper provides a century-scale causal analysis of the feedback between public-transport accessibility and ridership. Evidence from Greater Sydney since 1855 identifies mutual Granger causality at aggregate, station, and neighborhood scales, strengthening the case for accessibility as a planning metric and for evolutionary models of transport and land use.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2024-11`
